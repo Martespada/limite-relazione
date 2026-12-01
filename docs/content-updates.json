@@ -93,5 +93,16 @@
       "index.html": "0daf2cec80836bc2fc53d5e391d354d87061177d4b60d7ebee82e94166a7699c",
       "atlante.html": "d733320db0e5eb122fa387d377388ebd888c626db50698fb168c4be0df0eb856"
     }
+  },
+  "2026-12-01-bodies": {
+    "article": "bodies",
+    "files": {
+      "index.html": "58a61c37c98c4a79e93a7f5cea8a7d9c6f551cf0d6359373feba24f97c580cdb",
+      "articoli.html": "7906fc21f1e57ed9adbfae9be3318f24a698b6d0d64020867f878ca4bd636103",
+      "catalogue-meta.js": "b311b7b7928a9f145fa8e05b95d5be9b4688141899bf5d88e56e9d79550a2b6f",
+      "atlante.html": "750ab15a774c3c5f7f3398b4a34b3d4c154f7ac804d4bc8119b1dcf894aa1f9a",
+      "articoli/bodies.html": "2860c328b74fc20bca04fde85083349da89f9fdc197733075f85e9743e0b9963",
+      "assets/articoli/BODIES.docx": "cb1da2c96f8e3d529d748e36f68950e854894b926b90f70eb4b6aee71fc0b9f3"
+    }
   }
 }

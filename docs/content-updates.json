@@ -104,5 +104,15 @@
       "articoli/bodies.html": "2860c328b74fc20bca04fde85083349da89f9fdc197733075f85e9743e0b9963",
       "assets/articoli/BODIES.docx": "cb1da2c96f8e3d529d748e36f68950e854894b926b90f70eb4b6aee71fc0b9f3"
     }
+  },
+  "2026-12-03-generativita": {
+    "poster": "generativita",
+    "section": "Mente, esperienza e relazione",
+    "files": {
+      "atlas-data.js": "4d23700b46915d5f5e5e599725cb5467ea8d3a35258697ff9b5ab5fbe9f3df2b",
+      "catalogue-meta.js": "827a52e9b10053b682ccf23878cd75596df10e6c4cde426e0e8662fa0591d115",
+      "index.html": "ca9b44634d198f32797c3c0c88cfa8ab5ca30d56663a2300fc577cf37ffe1231",
+      "atlante.html": "b97a48192684749278b5cd89af0adb0aaa85fd2129980eb791bdc364aed45c36"
+    }
   }
 }

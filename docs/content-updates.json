@@ -114,5 +114,13 @@
       "index.html": "ca9b44634d198f32797c3c0c88cfa8ab5ca30d56663a2300fc577cf37ffe1231",
       "atlante.html": "b97a48192684749278b5cd89af0adb0aaa85fd2129980eb791bdc364aed45c36"
     }
+  },
+  "2026-12-03-generativita-revisione": {
+    "poster": "generativita",
+    "section": "Mente, esperienza e relazione",
+    "files": {
+      "atlas-data.js": "7cdd501bdd3b529faf5a6ec45a2ba7f5238a85d043a814d7222d006235469c73",
+      "atlante.html": "4ff21aab81bfa6655f24c97fd65028c3b52bcf1cba8e7dea88a35d87c0abba71"
+    }
   }
 }

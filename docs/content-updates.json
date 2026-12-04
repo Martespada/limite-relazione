@@ -122,5 +122,19 @@
       "atlas-data.js": "7cdd501bdd3b529faf5a6ec45a2ba7f5238a85d043a814d7222d006235469c73",
       "atlante.html": "4ff21aab81bfa6655f24c97fd65028c3b52bcf1cba8e7dea88a35d87c0abba71"
     }
+  },
+  "2026-12-04-sospensione-pdf": {
+    "reason": "Sospensione temporanea dal sito dei due contributi PDF, su richiesta dell’autore. Restano integri nel repository; il build li esclude dal sito pubblicato.",
+    "withheld": [
+      "assets/autore/articoli/cultural-awareness-comunicazione-psyops-2012.pdf",
+      "assets/autore/articoli/aquila-omnia-diario-di-bordo-2021.pdf",
+      "assets/autore/articoli/cultural-awareness-cover.webp",
+      "assets/autore/articoli/aquila-omnia-cover.webp"
+    ],
+    "files": {
+      "articoli.html": "2dac537d79cc38ed3d4434d65a0f3fc8ce6ff540b52b4f3b19b8e6411021f692",
+      "autore.html": "8a6d8ffbf110389a7f27c027b729df2d0acc5e9318ee15c4cdfafb54bd71c68a",
+      "site.js": "856bf09151b108e2e0bfee955e4583923cfc72cec057fcc0050fb13a6b63f6ea"
+    }
   }
 }

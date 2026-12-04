@@ -15,6 +15,23 @@ assert output!=source and ROOT in output.parents, 'Output must be a project subf
 if output.exists():
     shutil.rmtree(output)
 shutil.copytree(source,output)
+# Temporary withdrawal from the published site; original files stay in the repository.
+withheld_files = [
+    "assets/autore/articoli/cultural-awareness-comunicazione-psyops-2012.pdf",
+    "assets/autore/articoli/aquila-omnia-diario-di-bordo-2021.pdf",
+    "assets/autore/articoli/cultural-awareness-cover.webp",
+    "assets/autore/articoli/aquila-omnia-cover.webp"
+]
+for relative in withheld_files:
+    path = output / relative
+    assert path.is_file(), f'Withheld source missing: {relative}'
+    path.unlink()
+for relative in withheld_files:
+    assert not (output / relative).exists(), f'Withheld file present in public output: {relative}'
+for page in output.rglob('*.html'):
+    content = page.read_text()
+    for relative in withheld_files:
+        assert Path(relative).name not in content, f'Withheld file still linked in {page}: {relative}'
 paths=list(output.rglob('*'))
 assert not any(p.is_symlink() for p in paths), 'Pages artifacts cannot contain symbolic links.'
 files=[p for p in paths if p.is_file()]

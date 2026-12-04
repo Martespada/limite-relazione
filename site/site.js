@@ -60,7 +60,7 @@
     const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
     const query = new URLSearchParams(location.search);
     input.value = query.get('q') || '';
-    type.value = ['all','articolo','pdf'].includes(query.get('formato')) ? query.get('formato') : 'all';
+    type.value = [...type.options].some(option => option.value === query.get('formato')) ? query.get('formato') : 'all';
     function filter() {
       const words = normalize(input.value).trim().split(/\s+/).filter(Boolean);
       let total = 0, pdf = 0, article = 0;
@@ -71,7 +71,8 @@
       document.getElementById('reading-count').textContent = `${total} ${total === 1 ? 'lettura' : 'letture'}`;
       document.getElementById('reading-empty').hidden = total !== 0;
       document.querySelector('.v2-archive-grid').hidden = article === 0;
-      document.querySelector('.v2-pdf-section').hidden = pdf === 0;
+      const pdfSection = document.querySelector('.v2-pdf-section');
+      if (pdfSection) pdfSection.hidden = pdf === 0;
       const url = new URL(location.href);
       input.value.trim() ? url.searchParams.set('q',input.value.trim()) : url.searchParams.delete('q');
       type.value !== 'all' ? url.searchParams.set('formato',type.value) : url.searchParams.delete('formato');

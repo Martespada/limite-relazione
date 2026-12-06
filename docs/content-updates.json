@@ -136,5 +136,16 @@
       "autore.html": "8a6d8ffbf110389a7f27c027b729df2d0acc5e9318ee15c4cdfafb54bd71c68a",
       "site.js": "856bf09151b108e2e0bfee955e4583923cfc72cec057fcc0050fb13a6b63f6ea"
     }
+  },
+  "2026-12-06-consapevolezza-metacognitiva": {
+    "poster": "consapevolezza-metacognitiva",
+    "section": "Mente, esperienza e relazione",
+    "files": {
+      "atlas-data.js": "d8d581644286ea94afcbf992ed9adef5c006c884279c3caf10039397246c1c06",
+      "catalogue-meta.js": "a953884ff82edefe087571f6a2a7c0f9ca58d2455fa2390e9cc982ef814c94aa",
+      "index.html": "3945a829240bbd11988da077a4283079ae2286487186981dc094254a102ec169",
+      "atlante.html": "401387c9295ea4678b549f82d8cd9bc319a449b71582daceeba018b79b657901",
+      "atlas.js": "dbbdce092cc33237defa8df17faf271a6a01882734f40b1ba2d5ee2b5509ab08"
+    }
   }
 }

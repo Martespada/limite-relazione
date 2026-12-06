@@ -6,7 +6,7 @@ const posters=JSON.parse(JSON.stringify(context.window.ATLAS_PREVIEW_POSTERS));
 const meta=JSON.parse(JSON.stringify(context.window.ATLAS_PREVIEW_META));
 const {defaults,filter,related,normalize}=require(path.join(site,'atlas-engine.js'));
 let checks=0;const check=(value,message)=>{assert(value,message);checks++};
-check(posters.length===133&&new Set(posters.map(p=>p.id)).size===posters.length,'Poster completeness');
+check(posters.length===134&&new Set(posters.map(p=>p.id)).size===posters.length,'Poster completeness');
 check(posters.some(p=>p.id==='hebb-learning'&&p.section==='Psicologia Strategica'),'Hebb in Psicologia Strategica');
 const painPoster=posters.find(p=>p.id==='gestione-del-dolore');
 check(painPoster?.section==='Psicologia Strategica'&&painPoster.animal==='Elefante','Gestione del dolore in Psicologia Strategica');

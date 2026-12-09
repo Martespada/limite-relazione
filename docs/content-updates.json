@@ -147,5 +147,17 @@
       "atlante.html": "401387c9295ea4678b549f82d8cd9bc319a449b71582daceeba018b79b657901",
       "atlas.js": "dbbdce092cc33237defa8df17faf271a6a01882734f40b1ba2d5ee2b5509ab08"
     }
+  },
+  "2026-12-09-interesse-individuale-bene-comune": {
+    "poster": "interesse-individuale-bene-comune",
+    "section": "Mente, esperienza e relazione",
+    "files": {
+      "atlas-data.js": "861a1a50e4aec2690bf952b999ea5a27028ee96795454f59cadf4ed161650b84",
+      "catalogue-meta.js": "787290397c3e6416196e98e5c8f1fcd2d84d10fe5de61c1816c08d232258e7e7",
+      "index.html": "c1f649eaf6c64dd14d349f6ecb714c68a851d4ce929c1dbfe06a9564d0de1e56",
+      "atlante.html": "6bfb49357488d1293628635effe23e954cce0216807bee906a80a0c17d0fe916",
+      "assets/definitivi/Interesse individuale e bene comune.png": "2a48cac204a809d11c74f299d97609e499f3075a2c03d6eb7676a984218eb382",
+      "assets/definitivi/Interesse individuale e bene comune.webp": "b839d8a10cbf3928cc6b3eb17454172f33202adda8d38cd85e204b5c37bb21fe"
+    }
   }
 }

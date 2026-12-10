@@ -180,5 +180,13 @@
       "data.js": "992868c2099c03ad5377fc2f46bda45d14445be1089363477078c226ceb25267",
       "atlante.html": "c28c02e955c6db570b00e8ffd8cf6fcaa931e4702cf60d335b5e2cb67259e87f"
     }
+  },
+  "2026-12-10-ricerca-parole-intere": {
+    "reason": "Ricerca libera per parole intere normalizzate, mantenendo corrispondenza di tutte le parole, filtri e ordinamento.",
+    "files": {
+      "atlas-engine.js": "ec2efc1a2e9a66f4a0912678b1fb4178ece204d019d97779920d010490475592",
+      "engine.js": "71a65e756363eadd9708bc1d2980bad55da587221f89c906ea466c75f7473424",
+      "atlante.html": "7826c9f4a7abcad74663261147993eaac95a9da8073a2efa760192c188ac54e1"
+    }
   }
 }

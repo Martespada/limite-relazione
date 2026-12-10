@@ -13,6 +13,13 @@ check(gamePoster?.section==='Psicologia Strategica'&&gamePoster.animals.includes
 const ambiguityPoster=posters.find(p=>p.id==='ambiguity');
 check(ambiguityPoster?.animal==='Bovino delle Highlands'&&ambiguityPoster.animals.length===1&&ambiguityPoster.animals[0]==='Bovino delle Highlands'&&!/pappagallo/i.test(ambiguityPoster.example),'Correct animal for ambiguity aversion');
 check(!filter(posters,{...defaults,q:'gallo'}).some(p=>p.id==='ambiguity'),'Ambiguity is not a gallo search result');
+const idsFor = q => filter(posters,{...defaults,q}).map(p=>p.id);
+check(idsFor('gallo').includes('teoria-dei-giochi')&&idsFor('gallo').includes('false-consensus')&&!idsFor('gallo').includes('confirmation'),'Whole-word gallo search');
+check(idsFor('pappagallo').includes('confirmation')&&!idsFor('pappagallo').includes('teoria-dei-giochi'),'Whole-word pappagallo search');
+check(idsFor('orso gallo').length===1&&idsFor('orso gallo')[0]==='teoria-dei-giochi','Multiple whole words');
+check(idsFor('GÀLLO').join(',')===idsFor('gallo').join(','),'Whole words accent and case normalization');
+check(idsFor('gall').length===0,'No incomplete word matches');
+check(idsFor('Bovino delle Highlands').includes('ambiguity'),'Correct bovine search');
 const painPoster=posters.find(p=>p.id==='gestione-del-dolore');
 check(painPoster?.section==='Psicologia Strategica'&&painPoster.animal==='Elefante','Gestione del dolore in Psicologia Strategica');
 check(filter(posters,{...defaults,section:painPoster.section,animal:'Elefante',author:'Giorgio Nardone',q:'perle'}).includes(painPoster),'Find Gestione del dolore by its metaphor and reference');

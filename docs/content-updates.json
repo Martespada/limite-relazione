@@ -188,5 +188,14 @@
       "engine.js": "71a65e756363eadd9708bc1d2980bad55da587221f89c906ea466c75f7473424",
       "atlante.html": "7826c9f4a7abcad74663261147993eaac95a9da8073a2efa760192c188ac54e1"
     }
+  },
+  "2026-12-10-correzione-autorita": {
+    "poster": "persuasion-authority",
+    "reason": "Precisazione dell’identificazione del soggetto illustrato: pellicano e pinguini.",
+    "files": {
+      "atlas-data.js": "3d2e03e8297c21262652529a8487e917ee25eecd6a5bcd3270d9489878dc1ac0",
+      "data.js": "0b5180b601921d7c3a9ffe350fe5a461b228df2eaa24f733b4341f71751a0be2",
+      "atlante.html": "298e3557b4977802f163ff9bc4842164b042cca2f9211cca5bfac3b6f36ea004"
+    }
   }
 }

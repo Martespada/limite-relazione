@@ -20,6 +20,9 @@ check(idsFor('orso gallo').length===1&&idsFor('orso gallo')[0]==='teoria-dei-gio
 check(idsFor('GÀLLO').join(',')===idsFor('gallo').join(','),'Whole words accent and case normalization');
 check(idsFor('gall').length===0,'No incomplete word matches');
 check(idsFor('Bovino delle Highlands').includes('ambiguity'),'Correct bovine search');
+const authorityPoster=posters.find(p=>p.id==='persuasion-authority');
+check(authorityPoster?.animal==='Pellicano · Pinguini'&&authorityPoster.animals.includes('Pellicano')&&authorityPoster.animals.includes('Pinguino')&&!authorityPoster.animals.includes('Uccello')&&authorityPoster.example.includes('pellicano in camice'),'Correct animal for Authority');
+check(filter(posters,{...defaults,animal:'Pellicano',q:'autorità'}).includes(authorityPoster),'Find Authority by pelican');
 const painPoster=posters.find(p=>p.id==='gestione-del-dolore');
 check(painPoster?.section==='Psicologia Strategica'&&painPoster.animal==='Elefante','Gestione del dolore in Psicologia Strategica');
 check(filter(posters,{...defaults,section:painPoster.section,animal:'Elefante',author:'Giorgio Nardone',q:'perle'}).includes(painPoster),'Find Gestione del dolore by its metaphor and reference');

@@ -5193,15 +5193,15 @@ window.ATLAS_POSTERS = [
     "name": "Autorità",
     "english": "Authority",
     "sourceName": "89973.png",
-    "animal": "Uccello in camice · Pinguini",
+    "animal": "Pellicano · Pinguini",
     "animals": [
-      "Uccello",
+      "Pellicano",
       "Pinguino"
     ],
     "slogan": "La relazione riconosce il valore dell’esperienza e della competenza. Il limite obbedisce all’autorità senza valutare criticamente.",
     "closing": "Anteprima autorevolmente consigliata del prossimo libro.",
     "description": "Le indicazioni di una persona percepita come esperta o autorevole possono orientare le nostre decisioni. Titoli, abbigliamento e simboli professionali possono contribuire a questa percezione. Il principio di autorità richiede quindi attenzione al rapporto fra i segnali di competenza, l’esperienza effettiva e l’ambito della proposta.",
-    "example": "Un uccello in camice, con stetoscopio e documenti, indica il cartello «Consigliato dagli esperti». I pinguini ascoltano e uno pensa «Se lo dice lui, deve essere giusto!». La scena mostra come l’aspetto autorevole della fonte possa assumere un peso decisivo nella valutazione del messaggio.",
+    "example": "Un pellicano in camice, con stetoscopio e documenti, indica il cartello «Consigliato dagli esperti». I pinguini ascoltano e uno pensa «Se lo dice lui, deve essere giusto!». La scena mostra come l’aspetto autorevole della fonte possa assumere un peso decisivo nella valutazione del messaggio.",
     "question": "Quale competenza pertinente sostiene questa indicazione, e quali elementi posso valutarne direttamente?",
     "aliases": [
       "autorità",
@@ -5232,7 +5232,7 @@ window.ATLAS_POSTERS = [
     "order": 106,
     "seriesNumber": 109,
     "approvalBatch": 29,
-    "note": "Poster definitivo fornito dall’autore nel ventinovesimo gruppo di allegati, 19 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. Soggetti principali: Uccello in camice · Pinguini. La scheda appartiene alla sezione Persuasione. Il PNG originale 2305×4096 è conservato senza modifiche.",
+    "note": "Poster definitivo fornito dall’autore nel ventinovesimo gruppo di allegati, 19 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. Soggetti principali: Pellicano · Pinguini. La scheda appartiene alla sezione Persuasione. Il PNG originale 2305×4096 è conservato senza modifiche.",
     "image": "assets/definitivi/persuasion-authority-original.png",
     "original": "assets/definitivi/persuasion-authority-original.png",
     "thumb": "assets/definitivi/persuasion-authority-thumb.webp",

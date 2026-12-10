@@ -159,5 +159,17 @@
       "assets/definitivi/Interesse individuale e bene comune.png": "2a48cac204a809d11c74f299d97609e499f3075a2c03d6eb7676a984218eb382",
       "assets/definitivi/Interesse individuale e bene comune.webp": "b839d8a10cbf3928cc6b3eb17454172f33202adda8d38cd85e204b5c37bb21fe"
     }
+  },
+  "2026-12-10-teoria-dei-giochi": {
+    "poster": "teoria-dei-giochi",
+    "section": "Psicologia Strategica",
+    "files": {
+      "atlas-data.js": "53776f136a27a81667a3f434f99217198fb1791eb516bdee924d3af44dc2090e",
+      "catalogue-meta.js": "64d18988032cffc8c824c10e2a5e24da0edd45b3d115e137fe93ad4abea80533",
+      "index.html": "4d766f471a1310c693c62475cc63b2c4e7801f9f574e5291af548446b7c7f59a",
+      "atlante.html": "c29bd89e2316519908ed800ec421966e7c2a4b520379cb30af6ef9c3ccd2d48b",
+      "assets/definitivi/teoria-dei-giochi-original.png": "3a1697d16461ef079e9598ce4ef5438a5175bfbdd2e3ed29b1c4525f4486229e",
+      "assets/definitivi/teoria-dei-giochi-thumb.webp": "5a64c59da86608e61eb9e4ea0cf36bd3c41a85d9b5fadfb02710abe5bbc3f93e"
+    }
   }
 }

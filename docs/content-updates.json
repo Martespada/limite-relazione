@@ -171,5 +171,14 @@
       "assets/definitivi/teoria-dei-giochi-original.png": "3a1697d16461ef079e9598ce4ef5438a5175bfbdd2e3ed29b1c4525f4486229e",
       "assets/definitivi/teoria-dei-giochi-thumb.webp": "5a64c59da86608e61eb9e4ea0cf36bd3c41a85d9b5fadfb02710abe5bbc3f93e"
     }
+  },
+  "2026-12-10-correzione-avversione-ambiguita": {
+    "poster": "ambiguity",
+    "reason": "Correzione identificazione animale: bovino delle Highlands, non pappagallo.",
+    "files": {
+      "atlas-data.js": "c80e8415fc26568734fb5fd4b9c4238bca06995bb7ad40f325da22f7f2d15062",
+      "data.js": "992868c2099c03ad5377fc2f46bda45d14445be1089363477078c226ceb25267",
+      "atlante.html": "c28c02e955c6db570b00e8ffd8cf6fcaa931e4702cf60d335b5e2cb67259e87f"
+    }
   }
 }

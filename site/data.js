@@ -1582,14 +1582,14 @@ window.ATLAS_POSTERS = [
     "id": "ambiguity",
     "name": "Avversione all’ambiguità",
     "english": "Ambiguity aversion / Ellsberg paradox",
-    "animal": "Pappagallo",
+    "animal": "Bovino delle Highlands",
     "animals": [
-      "Pappagallo"
+      "Bovino delle Highlands"
     ],
     "family": "Decisione",
     "slogan": "La relazione sa stare anche nell’incertezza. Il limite sceglie ciò che conosce perché ciò che non sa lo spaventa.",
     "description": "Possiamo preferire una scelta con probabilità note a una con probabilità sconosciute. Il paradosso di Ellsberg rende visibile la differenza fra rischio misurabile e ambiguità.",
-    "example": "Il pappagallo guarda due urne: una mostra probabilità note, l’altra un punto interrogativo. La familiarità può pesare più delle opportunità ancora da valutare.",
+    "example": "Il bovino delle Highlands guarda due urne: una mostra probabilità note, l’altra un punto interrogativo. La familiarità può pesare più delle opportunità ancora da valutare.",
     "question": "Che cosa so realmente delle due opzioni, e che cosa manca?",
     "status": "definitive",
     "note": "Poster definitivo fornito dall’autore nel quarto gruppo di dieci immagini, 4 ottobre 2026. Abbinamento e slogan trascritti dal poster.",

@@ -10,6 +10,9 @@ check(posters.length===136&&new Set(posters.map(p=>p.id)).size===posters.length,
 check(posters.some(p=>p.id==='hebb-learning'&&p.section==='Psicologia Strategica'),'Hebb in Psicologia Strategica');
 const gamePoster=posters.find(p=>p.id==='teoria-dei-giochi');
 check(gamePoster?.section==='Psicologia Strategica'&&gamePoster.animals.includes('Orso')&&gamePoster.animals.includes('Gallo')&&gamePoster.references.length===2,'Teoria dei Giochi in Psicologia Strategica');
+const ambiguityPoster=posters.find(p=>p.id==='ambiguity');
+check(ambiguityPoster?.animal==='Bovino delle Highlands'&&ambiguityPoster.animals.length===1&&ambiguityPoster.animals[0]==='Bovino delle Highlands'&&!/pappagallo/i.test(ambiguityPoster.example),'Correct animal for ambiguity aversion');
+check(!filter(posters,{...defaults,q:'gallo'}).some(p=>p.id==='ambiguity'),'Ambiguity is not a gallo search result');
 const painPoster=posters.find(p=>p.id==='gestione-del-dolore');
 check(painPoster?.section==='Psicologia Strategica'&&painPoster.animal==='Elefante','Gestione del dolore in Psicologia Strategica');
 check(filter(posters,{...defaults,section:painPoster.section,animal:'Elefante',author:'Giorgio Nardone',q:'perle'}).includes(painPoster),'Find Gestione del dolore by its metaphor and reference');

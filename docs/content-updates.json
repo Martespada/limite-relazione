@@ -197,5 +197,33 @@
       "data.js": "0b5180b601921d7c3a9ffe350fe5a461b228df2eaa24f733b4341f71751a0be2",
       "atlante.html": "298e3557b4977802f163ff9bc4842164b042cca2f9211cca5bfac3b6f36ea004"
     }
+  },
+  "2026-12-10-revisione-animali": {
+    "reason": "Revisione delle denominazioni e dei filtri dei soggetti illustrati. Conservate le identificazioni prudenti nei disegni stilizzati.",
+    "posters": [
+      "groupthink",
+      "false-consensus",
+      "probability-neglect",
+      "attribution",
+      "polarization",
+      "affinity",
+      "bandwagon",
+      "ulterior-motives",
+      "lollapalooza",
+      "flight-response",
+      "fawn-response",
+      "paradoxical-stratagem",
+      "pareidolia",
+      "persuasion-scarcity",
+      "persuasion-contrast",
+      "strategic-double-bind",
+      "continuing-bonds",
+      "interesse-individuale-bene-comune"
+    ],
+    "files": {
+      "atlas-data.js": "f513c4e0620b878f3ff96c163164031d18310c4cd92f8190c0bcc95e0194898d",
+      "data.js": "9f448f79e59752f5ad04d80601b3e821b74ec01b64bd7638312d7c84a7714af9",
+      "atlante.html": "3a62d65c259d25ad4767cbe32a4c55c61648691141d00ec9e97e7499964391e0"
+    }
   }
 }

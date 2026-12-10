@@ -263,7 +263,7 @@ window.ATLAS_POSTERS = [
     "english": "Groupthink",
     "animal": "Pinguini",
     "animals": [
-      "Pinguini"
+      "Pinguino"
     ],
     "family": "Relazione",
     "slogan": "La relazione accoglie anche il dissenso. Il limite comincia quando tutti smettono di contraddirsi.",
@@ -557,9 +557,12 @@ window.ATLAS_POSTERS = [
     "id": "false-consensus",
     "name": "Effetto del falso consenso",
     "english": "False consensus effect",
-    "animal": "Gallo",
+    "animal": "Gallo · Galline · Capra · Anatra",
     "animals": [
-      "Gallo"
+      "Gallo",
+      "Gallina",
+      "Capra",
+      "Anatra"
     ],
     "family": "Relazione",
     "slogan": "La relazione ascolta anche ciò che l’altro pensa davvero. Il limite presume che, se lo penso io, allora lo pensano tutti.",
@@ -851,9 +854,10 @@ window.ATLAS_POSTERS = [
     "id": "probability-neglect",
     "name": "Trascuratezza della probabilità",
     "english": "Probability neglect",
-    "animal": "Elefante",
+    "animal": "Elefante · Topolino",
     "animals": [
-      "Elefante"
+      "Elefante",
+      "Topolino"
     ],
     "family": "Decisione",
     "description": "Quando uno scenario evoca una forte emozione, possiamo concentrarci sulla gravità del possibile esito e dare troppo poco peso alla sua probabilità. Il rischio viene valutato soprattutto attraverso l’immagine temuta.",
@@ -894,14 +898,15 @@ window.ATLAS_POSTERS = [
     "id": "attribution",
     "name": "Errore fondamentale di attribuzione",
     "english": "Fundamental attribution error",
-    "animal": "Suricato",
+    "animal": "Suricato · Capra",
     "animals": [
-      "Suricato"
+      "Suricato",
+      "Capra"
     ],
     "family": "Relazione",
     "slogan": "La relazione prova a capire anche la situazione. Il limite guarda ciò che fai e decide chi sei.",
     "description": "Spiegare un comportamento soprattutto con le qualità della persona può oscurare il peso della situazione. La lettura del contesto resta necessaria.",
-    "example": "Un animale cade; il suricato conclude che sia incapace senza esplorare le condizioni del terreno e della situazione.",
+    "example": "Un capretto cade; il suricato conclude che sia incapace senza esplorare le condizioni del terreno e della situazione.",
     "question": "Quali condizioni della situazione potrebbero contribuire al comportamento?",
     "status": "definitive",
     "note": "Poster definitivo fornito dall’autore nel terzo gruppo di dieci immagini, 4 ottobre 2026. Abbinamento e slogan trascritti dal poster.",
@@ -1022,9 +1027,18 @@ window.ATLAS_POSTERS = [
     "id": "polarization",
     "name": "Polarizzazione di gruppo",
     "english": "Group polarization",
-    "animal": "Due gruppi di animali",
+    "animal": "Cane · Asino · Capra · Zebra · Coniglio · Volpe · Orso · Cinghiale · Gufo · Scoiattolo",
     "animals": [
-      "Due gruppi di animali"
+      "Cane",
+      "Asino",
+      "Capra",
+      "Zebra",
+      "Coniglio",
+      "Volpe",
+      "Orso",
+      "Cinghiale",
+      "Gufo",
+      "Scoiattolo"
     ],
     "family": "Relazione",
     "slogan": "La relazione cerca un terreno comune. Il limite ascolta i propri e si allontana sempre di più dagli altri.",
@@ -1201,7 +1215,7 @@ window.ATLAS_POSTERS = [
     "english": "Affinity bias",
     "animal": "Fenicotteri",
     "animals": [
-      "Fenicotteri"
+      "Fenicottero"
     ],
     "family": "Relazione",
     "slogan": "La relazione prova a conoscere anche chi è diverso. Il limite si fida più facilmente di chi gli somiglia.",
@@ -1497,7 +1511,7 @@ window.ATLAS_POSTERS = [
     "english": "Bandwagon effect",
     "animal": "Pecore",
     "animals": [
-      "Pecore"
+      "Pecora"
     ],
     "family": "Relazione",
     "description": "La popolarità di una scelta può aumentare la propensione ad adottarla. La diffusione diventa una ragione per seguirla e può prendere il posto di una valutazione delle informazioni pertinenti.",
@@ -1539,9 +1553,10 @@ window.ATLAS_POSTERS = [
     "id": "ulterior-motives",
     "name": "Sospetto di secondi fini",
     "english": "Suspicion of ulterior motives",
-    "animal": "Maialino",
+    "animal": "Maialino · Volpe",
     "animals": [
-      "Maialino"
+      "Maialino",
+      "Volpe"
     ],
     "family": "Relazione",
     "slogan": "La relazione ascolta ciò che l’altro dice. Il limite pensa: sì, ma cosa ci guadagna?",
@@ -1793,7 +1808,7 @@ window.ATLAS_POSTERS = [
     "animal": "Cane · Pecore · Gufo · Pavone · Asino",
     "animals": [
       "Cane",
-      "Pecore",
+      "Pecora",
       "Gufo",
       "Pavone",
       "Asino"
@@ -2327,9 +2342,10 @@ window.ATLAS_POSTERS = [
     "id": "flight-response",
     "name": "Risposta di fuga",
     "english": "Flight response",
-    "animal": "Gazzella",
+    "animal": "Gazzella · Leone",
     "animals": [
-      "Gazzella"
+      "Gazzella",
+      "Leone"
     ],
     "slogan": "La relazione cerca distanza per ritrovare orientamento. Il limite, quando sente pericolo, pensa che salvarsi significhi sparire.",
     "closing": "Anteprima istintivamente sfuggente del prossimo libro.",
@@ -2469,9 +2485,10 @@ window.ATLAS_POSTERS = [
     "id": "fawn-response",
     "name": "Risposta compiacente",
     "english": "Fawn response",
-    "animal": "Cane",
+    "animal": "Cane · Lupo",
     "animals": [
-      "Cane"
+      "Cane",
+      "Lupo"
     ],
     "slogan": "La relazione riconosce il bisogno di proteggersi senza compiacere tutto e tutti. Il limite, quando sente pericolo, cerca sicurezza adattandosi all’altro.",
     "closing": "Anteprima istintivamente accomodante del prossimo libro.",
@@ -4471,10 +4488,10 @@ window.ATLAS_POSTERS = [
       "cervo",
       "lepre"
     ],
-    "note": "Poster definitivo fornito dall’autore nel ventitreesimo gruppo di allegati, 13 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. Un canide avvicina un ramo acceso al fuoco mentre orso, procione, cervo e lepre osservano. La scena è una metafora dello stratagemma paradossale. Inserito in Mente, esperienza e relazione, nel tema Psicologia strategica.",
-    "animal": "Canide · Orso · Procione · Cervo · Lepre",
+    "note": "Poster definitivo fornito dall’autore nel ventitreesimo gruppo di allegati, 13 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. Un coyote avvicina un ramo acceso al fuoco mentre orso, procione, cervo e lepre osservano. La scena è una metafora dello stratagemma paradossale. Inserito in Mente, esperienza e relazione, nel tema Psicologia strategica.",
+    "animal": "Coyote · Orso · Procione · Cervo · Lepre",
     "animals": [
-      "Canide",
+      "Coyote",
       "Orso",
       "Procione",
       "Cervo",
@@ -4922,16 +4939,17 @@ window.ATLAS_POSTERS = [
     "name": "Pareidolia",
     "english": "Pareidolia",
     "sourceName": "89249.png",
-    "animal": "Uccello dal piumaggio a ventaglio",
+    "animal": "Uccello fantastico · Furetto",
     "animals": [
-      "Uccello"
+      "Uccello fantastico",
+      "Furetto"
     ],
     "family": "Informazione",
     "section": "Mente, esperienza e relazione",
     "slogan": "La relazione distingue ciò che osserva da ciò che la mente riconosce. Il limite vede un volto anche dove ci sono soltanto forme.",
     "closing": "Anteprima apparentemente riconoscibile del prossimo libro.",
     "description": "La pareidolia consiste nel riconoscere forme familiari in configurazioni che non rappresentano davvero ciò che vi vediamo. Nella pareidolia facciale, pochi indizi possono attivare rapidamente i processi con cui rileviamo i volti; anche aspettative e interpretazioni contribuiscono a dare forma a ciò che percepiamo. È un fenomeno comune della percezione. La scheda sull’apofenia riguarda l’attribuzione di legami e significati fra elementi; qui l’attenzione è sulla configurazione visiva che viene riconosciuta come un volto.",
-    "example": "L’uccello mostra il piumaggio rosso disposto a ventaglio: due grandi ocelli ricordano gli occhi di un volto, e l’osservatore esclama «Ma… mi sta fissando?!». I riquadri separano ciò che percepiamo, «Un volto che ci osserva», da ciò che è raffigurato, «Solo piume e colori». Nella vita quotidiana accade quando vediamo una faccia nelle venature di un tronco o in una presa elettrica: possiamo riconoscere la somiglianza sapendo che l’oggetto resta quello che è.",
+    "example": "L’uccello fantastico mostra il piumaggio rosso disposto a ventaglio: due grandi ocelli ricordano gli occhi di un volto, e il furetto esclama «Ma… mi sta fissando?!». I riquadri separano ciò che percepiamo, «Un volto che ci osserva», da ciò che è raffigurato, «Solo piume e colori». Nella vita quotidiana accade quando vediamo una faccia nelle venature di un tronco o in una presa elettrica: possiamo riconoscere la somiglianza sapendo che l’oggetto resta quello che è.",
     "question": "Quali dettagli vedo davvero, e quali sto unendo per riconoscervi un volto?",
     "aliases": [
       "pareidolia facciale",
@@ -4946,7 +4964,7 @@ window.ATLAS_POSTERS = [
       "solo piume e colori",
       "trullo"
     ],
-    "note": "Poster definitivo fornito dall’autore nel ventisettesimo gruppo di allegati, 16 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. L’uccello rosso dal piumaggio a ventaglio e i motivi circolari sulle piume costruiscono la metafora di un volto apparente, osservato da un piccolo mammifero; sullo sfondo compare un trullo. Il PNG originale 2305×4096 è conservato senza modifiche. La scheda appartiene al tema Informazione della sezione Mente, esperienza e relazione. Identificazione dell’animale corretta su indicazione dell’autore il 16 ottobre 2026; l’animale è indicato in forma descrittiva.",
+    "note": "Poster definitivo fornito dall’autore nel ventisettesimo gruppo di allegati, 16 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. L’uccello fantastico rosso dal piumaggio a ventaglio e i motivi circolari sulle piume costruiscono la metafora di un volto apparente, osservato da un furetto; sullo sfondo compare un trullo. Il PNG originale 2305×4096 è conservato senza modifiche. La scheda appartiene al tema Informazione della sezione Mente, esperienza e relazione. Identificazione dell’animale corretta su indicazione dell’autore il 16 ottobre 2026; l’animale è indicato in forma descrittiva.",
     "authors": [
       "Susan G. Wardle",
       "Jessica Taubert",
@@ -5089,15 +5107,15 @@ window.ATLAS_POSTERS = [
     "name": "Scarsità",
     "english": "Scarcity",
     "sourceName": "89975.png",
-    "animal": "Uccello mercante · Pinguino",
+    "animal": "Corvide · Pinguino",
     "animals": [
-      "Uccello",
+      "Corvide",
       "Pinguino"
     ],
     "slogan": "La relazione valuta il valore anche quando il tempo stringe. Il limite desidera di più ciò che teme di perdere.",
     "closing": "Anteprima a tempo limitato del prossimo libro.",
     "description": "Un’opportunità può apparire più desiderabile quando è presentata come rara, in esaurimento o disponibile per poco tempo. La disponibilità limitata può aumentare l’urgenza percepita anche quando le qualità dell’oggetto restano uguali. Il poster invita a distinguere rarità, interesse personale e valore della proposta.",
-    "example": "Un uccello mercante presenta un francobollo sotto vetro, fra i cartelli «Rarissimo», «Ultimo esemplare» e «Solo per oggi». Il pinguino collezionista guarda l’offerta con evidente agitazione. La clessidra mette in scena la fretta di decidere prima di perdere un’occasione.",
+    "example": "Un corvide mercante presenta un francobollo sotto vetro, fra i cartelli «Rarissimo», «Ultimo esemplare» e «Solo per oggi». Il pinguino collezionista guarda l’offerta con evidente agitazione. La clessidra mette in scena la fretta di decidere prima di perdere un’occasione.",
     "question": "Quanto mi interessa davvero questa offerta, oltre alla paura che non sia più disponibile?",
     "aliases": [
       "scarsità",
@@ -5129,7 +5147,7 @@ window.ATLAS_POSTERS = [
     "order": 104,
     "seriesNumber": 107,
     "approvalBatch": 29,
-    "note": "Poster definitivo fornito dall’autore nel ventinovesimo gruppo di allegati, 19 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. Soggetti principali: Uccello mercante · Pinguino. La scheda appartiene alla sezione Persuasione. Il PNG originale 2305×4096 è conservato senza modifiche.",
+    "note": "Poster definitivo fornito dall’autore nel ventinovesimo gruppo di allegati, 19 ottobre 2026. Titolo, slogan e chiusura trascritti dall’originale. Soggetti principali: Corvide · Pinguino. La scheda appartiene alla sezione Persuasione. Il PNG originale 2305×4096 è conservato senza modifiche. Il corvide è stilizzato: l’identificazione della specie (per esempio una gazza) non è certa.",
     "image": "assets/definitivi/persuasion-scarcity-original.png",
     "original": "assets/definitivi/persuasion-scarcity-original.png",
     "thumb": "assets/definitivi/persuasion-scarcity-thumb.webp",
@@ -5298,6 +5316,7 @@ window.ATLAS_POSTERS = [
     "sourceName": "89971.png",
     "animal": "Bulldog · Lepre · Volpe",
     "animals": [
+      "Bulldog",
       "Cane",
       "Lepre",
       "Volpe"
@@ -5942,9 +5961,8 @@ window.ATLAS_POSTERS = [
     "sourceName": "92623.png",
     "name": "Doppio legame",
     "english": "Double bind",
-    "animal": "Canide adulto · Cucciolo",
+    "animal": "Cane adulto · Cucciolo",
     "animals": [
-      "Canide",
       "Cane",
       "Cucciolo"
     ],
@@ -5952,7 +5970,7 @@ window.ATLAS_POSTERS = [
     "slogan": "La relazione permette di chiarire anche ciò che si contraddice. Il limite impone messaggi incompatibili senza lasciare spazio per discuterli.",
     "closing": "Anteprima spaventosamente contraddittoria del prossimo libro.",
     "description": "Il doppio legame implica messaggi incompatibili su livelli diversi, ripetuti in una relazione significativa, senza possibilità di chiarirli o sottrarsi. L’ordine di essere spontanei illustra un’ingiunzione paradossale: da solo non esaurisce queste condizioni.",
-    "example": "Alla porta di casa, il canide adulto dice al cucciolo travestito da fantasma: «Vai! e sii spontaneo!». Il cucciolo esita: come può essere spontaneo obbedendo a un ordine? Il poster invita a rendere discutibile la contraddizione.",
+    "example": "Alla porta di casa, il cane adulto dice al cucciolo travestito da fantasma: «Vai! e sii spontaneo!». Il cucciolo esita: come può essere spontaneo obbedendo a un ordine? Il poster invita a rendere discutibile la contraddizione.",
     "question": "Posso chiedere di chiarire i messaggi incompatibili che ricevo?",
     "aliases": [
       "double bind",
@@ -6328,15 +6346,16 @@ window.ATLAS_POSTERS = [
     "sourceName": "93027.png",
     "name": "Legami che continuano",
     "english": "Continuing bonds",
-    "animal": "Cane nudo",
+    "animal": "Cane nudo messicano (tipo Xoloitzcuintle)",
     "animals": [
       "Cane",
-      "Cane nudo"
+      "Cane nudo",
+      "Xoloitzcuintle"
     ],
     "slogan": "La relazione trova nei ricordi un modo per continuare il legame. Il limite crede che andare avanti significhi dimenticare.",
     "closing": "Anteprima affettuosamente ricordata del prossimo libro.",
     "description": "L’espressione continuing bonds indica la possibilità che il rapporto con una persona morta continui in forma simbolica e interiore, attraverso ricordi, gesti e significati condivisi. Elaborare la perdita può comportare trasformare quel legame, senza dover cancellare il ricordo. Le forme e il significato di questa continuità variano fra persone e nel tempo.",
-    "example": "Un cane nudo si trova accanto a un’ofrenda, tra fotografie, fiori arancioni e candele, nell’ambientazione del Día de Muertos. Le figure luminose nel cielo richiamano le persone ritratte nelle cornici: una rappresentazione narrativa del ricordo e del legame affettivo che può trovare posto nella vita presente.",
+    "example": "Un cane nudo di tipo Xoloitzcuintle si trova accanto a un’ofrenda, tra fotografie, fiori arancioni e candele, nell’ambientazione del Día de Muertos. Le figure luminose nel cielo richiamano le persone ritratte nelle cornici: una rappresentazione narrativa del ricordo e del legame affettivo che può trovare posto nella vita presente.",
     "question": "Quale ricordo, gesto o valore può dare oggi un posto a questo legame nella mia vita?",
     "aliases": [
       "continuing bonds",
@@ -6379,7 +6398,7 @@ window.ATLAS_POSTERS = [
     "referenceHeading": "LUTTO E CONTINUITÀ DEL LEGAME · RIFERIMENTI",
     "referenceOrigin": "Riferimenti bibliografici aggiunti alla scheda per inquadrare il concetto. La scena, gli animali e gli slogan appartengono alla serie dell’autore. Il poster propone una lettura narrativa del ricordo, senza prescrivere un unico modo di vivere il lutto.",
     "status": "definitive",
-    "note": "Poster definitivo fornito dall’autore il 1° novembre 2026 per la sezione Mente, esperienza e relazione. Soggetto: cane nudo accanto a un’ofrenda. Titolo, slogan e chiusura trascritti dall’originale. Il PNG originale 2305×4096 è conservato senza modifiche.",
+    "note": "Poster definitivo fornito dall’autore il 1° novembre 2026 per la sezione Mente, esperienza e relazione. Soggetto: cane nudo di tipo Xoloitzcuintle accanto a un’ofrenda. Titolo, slogan e chiusura trascritti dall’originale. Il PNG originale 2305×4096 è conservato senza modifiche.",
     "image": "assets/definitivi/continuing-bonds-original.png",
     "original": "assets/definitivi/continuing-bonds-original.png",
     "thumb": "assets/definitivi/continuing-bonds-thumb.webp",

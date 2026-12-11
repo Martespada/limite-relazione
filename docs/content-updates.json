@@ -225,5 +225,17 @@
       "data.js": "9f448f79e59752f5ad04d80601b3e821b74ec01b64bd7638312d7c84a7714af9",
       "atlante.html": "3a62d65c259d25ad4767cbe32a4c55c61648691141d00ec9e97e7499964391e0"
     }
+  },
+  "2026-12-11-teoria-del-campo": {
+    "poster": "teoria-del-campo",
+    "section": "Mente, esperienza e relazione",
+    "files": {
+      "atlas-data.js": "31d9c5871de3e4273205055012f3629de7d86f5e2c6cc61feb7a0f51e6edde83",
+      "catalogue-meta.js": "02f74db3540347b6a917315570909e6e953054521b7c0c5856ba2c6ec2017447",
+      "index.html": "4f07a5cc3cd50b536d5957a1e2feb25affbca0116279783a92fae4e6988e31c6",
+      "atlante.html": "1f508ca7bb7add27d1308e5992c4decaa4106f9531659cf0731769b637575eb6",
+      "assets/definitivi/teoria-del-campo-original.png": "2dd70b8e295e1e0cb3ca45bebbfa358fa99c878a39433c9d099f6d3618ee75ff",
+      "assets/definitivi/teoria-del-campo-thumb.webp": "572073b75cfb6819c0c39c454d74e61201144e39b8faa539fec080aa91ad5ffb"
+    }
   }
 }

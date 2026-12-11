@@ -237,5 +237,16 @@
       "assets/definitivi/teoria-del-campo-original.png": "2dd70b8e295e1e0cb3ca45bebbfa358fa99c878a39433c9d099f6d3618ee75ff",
       "assets/definitivi/teoria-del-campo-thumb.webp": "572073b75cfb6819c0c39c454d74e61201144e39b8faa539fec080aa91ad5ffb"
     }
+  },
+  "2026-12-11-teoria-del-campo-correzione-poster": {
+    "poster": "teoria-del-campo",
+    "section": "Mente, esperienza e relazione",
+    "reason": "Correzione del refuso grafico nella parola «presunte». Sostituzione dell’immagine e della miniatura; scheda invariata.",
+    "files": {
+      "atlas-data.js": "3798599ed7dc78f886be6163ffe6a40104471c9d225f0174db24607c828bc95d",
+      "atlante.html": "968cc66d1def79514bcb1742c9cdd35d497743c515cc9abf1ab9db214dfc628c",
+      "assets/definitivi/teoria-del-campo-original-corrected.png": "1b015a5cc1e2d32b3833263fd1a3f565a65538fdb03ff6512453cb29d8411aa0",
+      "assets/definitivi/teoria-del-campo-thumb-corrected.webp": "84fd99aa010620204a98d2adf36d77108602c904899e012c304607119a56db78"
+    }
   }
 }

@@ -248,5 +248,17 @@
       "assets/definitivi/teoria-del-campo-original-corrected.png": "1b015a5cc1e2d32b3833263fd1a3f565a65538fdb03ff6512453cb29d8411aa0",
       "assets/definitivi/teoria-del-campo-thumb-corrected.webp": "84fd99aa010620204a98d2adf36d77108602c904899e012c304607119a56db78"
     }
+  },
+  "2026-12-20-riflesso-di-semmelweis": {
+    "poster": "riflesso-di-semmelweis",
+    "section": "Mente, esperienza e relazione",
+    "files": {
+      "atlas-data.js": "a5f99d3fdd7d6f141133520be6d3ec554a4ca2dcc7d503ccda0d0c9daadf860a",
+      "catalogue-meta.js": "4637f29f127ef573c7d3a327d9633ceeb3cbe495a4730fe093f8f9e8103c3429",
+      "index.html": "19aab7ca753534fe465bbc52896539c55b2ad935bf9369625bdb1b7b9fb3dd86",
+      "atlante.html": "599f7e693f9ebcc6f402aafc8f5e2df43d9845d8701d4ddcf29b4d6a5f5d0d27",
+      "assets/definitivi/riflesso-di-semmelweis-original.png": "55cd9fadfa3b20d68984e8071bcbb6c2eb38f8fa4841b141d7e338bf6e0da48c",
+      "assets/definitivi/riflesso-di-semmelweis-thumb.webp": "85373a995da1949897225d3b6ca9bf0f6f60e8bb33e49293cf0ef8dbc6825f0b"
+    }
   }
 }

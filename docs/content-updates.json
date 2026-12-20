@@ -270,5 +270,17 @@
       "atlas-data.js": "84ea9c898e9171990828ec9cbb3d8a80bec5560619a806ba0101aa3b576436e2",
       "atlas-engine.js": "bf9527e09de15cffdef66e0b7d5b9b731c33219ca24666a9ea651b599ee0f97d"
     }
+  },
+  "2026-12-20-articolo-teoria-dei-giochi": {
+    "article": "teoria-dei-giochi",
+    "section": "Articoli",
+    "files": {
+      "articoli/teoria-dei-giochi.html": "0466e1cd827be8a1e875eb49c37668058c6cb33876bd3649e354523374a4bcd1",
+      "catalogue-meta.js": "d4a747b4879c3fd3e0e0a79306ada3b00d033ce570cbb5db233a7a1ccf88ec7b",
+      "atlante.html": "d9f00d03ed644f6b498d866de6d4420bda2a350df0a4b4ec3f206e9aeaacfffe",
+      "index.html": "74a90a4184d0704f69eb316502a35f524c4d2f09f8f13bf53932576b8ce0840b",
+      "articoli.html": "15da502aa58ab0b6d5244c0f86c4bb0a51e87c5267881861de13ea5450bfbee6",
+      "assets/articoli/teoria-dei-giochi.png": "59ff3e131625007e42f5cac044c09c724f9600ca9e0fe054604e1d554e9ce432"
+    }
   }
 }

@@ -10,6 +10,7 @@ check(posters.length===138&&new Set(posters.map(p=>p.id)).size===posters.length,
 check(posters.some(p=>p.id==='hebb-learning'&&p.section==='Psicologia Strategica'),'Hebb in Psicologia Strategica');
 const semmelweis=posters.find(p=>p.id==='riflesso-di-semmelweis');
 check(semmelweis?.section==='Mente, esperienza e relazione'&&semmelweis.references.length===5&&filter(posters,{...defaults,animal:'Gufo',q:'Semmelweis'}).includes(semmelweis),'Riflesso di Semmelweis in Mente, esperienza e relazione');
+assert.deepEqual(related(posters,semmelweis).map(x=>x.id),["dissonance","confirmation","consapevolezza-metacognitiva"]);
 const fieldPoster=posters.find(p=>p.id==='teoria-del-campo');
 check(fieldPoster?.section==='Mente, esperienza e relazione'&&fieldPoster.animals.includes('Toro')&&fieldPoster.authors.includes('Kurt Lewin')&&fieldPoster.references.length===2,'La teoria del campo in Mente, esperienza e relazione');
 check(filter(posters,{...defaults,animal:'Toro',author:'Kurt Lewin',q:'contesto'}).includes(fieldPoster),'Find La teoria del campo by context, animal and author');
@@ -62,7 +63,13 @@ for(const p of posters){
  check(filter(posters,{...defaults,q:p.name}).some(x=>x.id===p.id),'Search by title '+p.id);
  for(const image of [p.thumb,p.image,p.original,...p.variants.map(v=>v.image)])check(fs.existsSync(path.join(site,image)),'Poster/variant file '+image);
  check(p.references.every(r=>r.label&&r.citation&&/^https?:/.test(r.url)),'Reference data '+p.id);
- check(related(posters,p).every(x=>x.id!==p.id&&x.section===p.section),'Related concepts '+p.id);
+ const links=related(posters,p);
+ if(p.relatedIds?.length){
+   check(p.relatedIds.length<=3 && new Set(p.relatedIds).size===p.relatedIds.length && !p.relatedIds.includes(p.id),'Unique editorial links '+p.id);
+   assert.deepEqual(links.map(x=>x.id),p.relatedIds);
+ }else{
+   check(links.every(x=>x.id!==p.id&&x.section===p.section),'Related concepts '+p.id);
+ }
 }
 check(filter(posters,{...defaults,q:'coccodrillo'}).some(p=>p.id==='truth-bias'),'Truth bias/crocodile');
 check(filter(posters,{...defaults,q:'bradipo'}).some(p=>p.id==='normalcy-bias'),'Normalcy/sloth');

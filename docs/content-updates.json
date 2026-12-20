@@ -260,5 +260,15 @@
       "assets/definitivi/riflesso-di-semmelweis-original.png": "55cd9fadfa3b20d68984e8071bcbb6c2eb38f8fa4841b141d7e338bf6e0da48c",
       "assets/definitivi/riflesso-di-semmelweis-thumb.webp": "85373a995da1949897225d3b6ca9bf0f6f60e8bb33e49293cf0ef8dbc6825f0b"
     }
+  },
+  "2026-12-20-semmelweis-collegamenti": {
+    "poster": "riflesso-di-semmelweis",
+    "section": "Mente, esperienza e relazione",
+    "reason": "Collegamenti editoriali in Esplora anche. Suggerimenti automatici invariati per le altre schede.",
+    "files": {
+      "atlante.html": "488a8ef053be6ba76d069a03a638581fb514b59d10403affb5bd33eb05faff95",
+      "atlas-data.js": "84ea9c898e9171990828ec9cbb3d8a80bec5560619a806ba0101aa3b576436e2",
+      "atlas-engine.js": "bf9527e09de15cffdef66e0b7d5b9b731c33219ca24666a9ea651b599ee0f97d"
+    }
   }
 }

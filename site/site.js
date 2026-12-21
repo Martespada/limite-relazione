@@ -70,7 +70,8 @@
       });
       document.getElementById('reading-count').textContent = `${total} ${total === 1 ? 'lettura' : 'letture'}`;
       document.getElementById('reading-empty').hidden = total !== 0;
-      document.querySelector('.v2-archive-grid').hidden = article === 0;
+      const grid = document.querySelector('.v2-archive-grid');
+      grid.hidden = !items.some(item => !item.hidden && grid.contains(item));
       const pdfSection = document.querySelector('.v2-pdf-section');
       if (pdfSection) pdfSection.hidden = pdf === 0;
       const url = new URL(location.href);

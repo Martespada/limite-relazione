@@ -282,5 +282,19 @@
       "articoli.html": "15da502aa58ab0b6d5244c0f86c4bb0a51e87c5267881861de13ea5450bfbee6",
       "assets/articoli/teoria-dei-giochi.png": "59ff3e131625007e42f5cac044c09c724f9600ca9e0fe054604e1d554e9ce432"
     }
+  },
+  "2026-12-21-teoria-dei-giochi-pdf": {
+    "article": "teoria-dei-giochi",
+    "section": "Articoli",
+    "reason": "PDF definitivo fornito da Tommaso Corona. Locandina e indirizzo della scheda invariati.",
+    "files": {
+      "catalogue-meta.js": "b0b30914690a5bdeae053198b7d6d68cfd76d7f128ef3c2181f2810034fff56e",
+      "site.js": "6642d36f8d863e2b4a2ff6b986a1fd19828e2ca8976ef8fbeb9ca41a4d0ff10a",
+      "articoli.html": "24972396a72aae70be58022c52a22aa09dbc83fa086b45ce3aa99a61b2f6d405",
+      "atlante.html": "34205f6e5df5bd144dc7e932e3878595684064f5099d588e6b67b1f9f942d90a",
+      "index.html": "97f781625bfbc6cedf88c651aba7c20026066d8cc98edda93c130be4fd2b7287",
+      "articoli/teoria-dei-giochi.html": "e83f0fdbf749793215b471cb18211f9f52de2d139d5013eced24a3a4219914ab",
+      "articoli/teoria-dei-giochi.pdf": "043c374726fbcfe7551c182229c6992be3e26116e0fe2747fb7ca2e31acde686"
+    }
   }
 }

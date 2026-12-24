@@ -337,5 +337,22 @@
       "apparato-iconografico/parte-1.html": "20ced742c185e0a66b9b8ff3dd468234a2e1d7a384b46af568f19699b8486a6d",
       "apparato-iconografico/apparato.css": "be88e7849155cfde3c57b76000e63638219936f11237d573ac023ffdd59428ee"
     }
+  },
+  "2026-12-24-infografiche-parte-ii": {
+    "section": "Apparato iconografico · Parte II",
+    "reason": "Tabelle 1a, 1b, 2a e 2b alle pagine 94–97 del volume.",
+    "files": {
+      "assets/apparato/mentalizzazione-1a.png": "b4364e02e1a1c669b8d4173ed4f9129309f962cdcf1026ae45ae4f34fa8c9815",
+      "assets/apparato/mentalizzazione-1a-mini.webp": "d224ce550014b67435c24e92cdfaa6c2bb772b59dd5f938ae29b1d936ed3b1f9",
+      "assets/apparato/mentalizzazione-1b.png": "d56f179f31445778d4c2474f224b3a8bf7ecb767f0ae34bfb77e5d6383dee084",
+      "assets/apparato/mentalizzazione-1b-mini.webp": "e8104a7604713c3e92811b1024205b4d1210afd3bbc199fb1ceea290246415ae",
+      "assets/apparato/mentalizzazione-2a.png": "864161c8cb892b91161618352bfe058a4b51dd5fe772ee4877af99ed8582a17d",
+      "assets/apparato/mentalizzazione-2a-mini.webp": "8e8f453c01393dc16b92d58eee7a29332a99e54ab79f9cdeaab4be25973e21b2",
+      "assets/apparato/mentalizzazione-2b.png": "b961b9dcb1e59d263e1f77dbff5e794c9a9eef4539e978cbbb4b9f4b7a787210",
+      "assets/apparato/mentalizzazione-2b-mini.webp": "e2ac4a0c5576fe79fd30359531eed9bc253dce4adff15c60339c3413401978ce",
+      "apparato-iconografico/index.html": "a04812007f69a7345ef00ec938ba2871847bbb76b492a06844f844565a5b0aea",
+      "apparato-iconografico/parte-2.html": "d53c4e598a905f658877ae76746f08d150062393529720d5970fe218d5b508c5",
+      "apparato-iconografico/apparato.css": "2e3c9ac96ef99ab6898054ebe804cee603f6b9c0e64a46706cecad115b439cac"
+    }
   }
 }

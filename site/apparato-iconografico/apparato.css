@@ -33,3 +33,8 @@
 .ic-plate>span{padding-top:18px}
 .ic-plates nav{display:flex;justify-content:space-between;border-top:1px solid var(--line)}
 @media(max-width:800px){.ic-list{grid-template-columns:1fr;max-width:500px;margin:22px auto}.ic-plate h3{min-height:0}.ic-plate img{aspect-ratio:auto}}
+
+.ic-pairs .ic-plate img{aspect-ratio:auto}
+.ic-pairs .ic-plate h3{margin-bottom:10px}
+.ic-polarities{font:italic 17px/1.5 Georgia,serif;color:var(--muted);margin:0 0 18px}
+@media(min-width:801px){.ic-pairs{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1020px;margin:26px auto}.ic-pairs .ic-plate img{margin:auto 0 0}}

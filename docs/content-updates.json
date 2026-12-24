@@ -378,5 +378,39 @@
       "apparato-iconografico/index.html": "2db73c1ccae5c1952cb83e8ce2f92d3fe290d39c60c7d17281c7e1d01e72487c",
       "apparato-iconografico/parte-3.html": "3f74afa8ff0bc78dad4d84c586d3640debc9934b1f4c9ccfd9e7ad20fdd7238e"
     }
+  },
+  "2026-12-24-infografiche-parte-iv": {
+    "section": "Apparato iconografico · Parte IV",
+    "reason": "Tredici tavole di Formazione e Resistenza, in ordine di pagina.",
+    "files": {
+      "assets/apparato/salute-limite-relazione.png": "08f651569485ae4531fe0b5d5be7c4767b606be70a7f2a98609ca9c74478c3d8",
+      "assets/apparato/salute-limite-relazione-mini.webp": "1d1c08f52e7893a9b9646523a0cce946fa15280efc6ae2f9c8795ac5c502f61e",
+      "assets/apparato/stressor-fisici.png": "dad1f4976fa14d4c37adc650ca7a16e9573089d64d48a8b082e9c9154d69a704",
+      "assets/apparato/stressor-fisici-mini.webp": "4680fd4dc1db08b58e1aeea79a33acfc277cff6f84e46edb7ac83b4ce6995a89",
+      "assets/apparato/stressor-mentali.png": "2188699ab8cbf07ae44913efb346af00549ecf2c6a1e284c9fa7ab045e813f05",
+      "assets/apparato/stressor-mentali-mini.webp": "cdedcb76e90ea2a2822cf5f0ed85071aaa0e26d6e571807e0eb516061b7900e8",
+      "assets/apparato/power-up.png": "da95de1bc33466008fe7a1a10e306d2a190f40823a7e9196aa5c4c9e040cdf86",
+      "assets/apparato/power-up-mini.webp": "bb4003dee51afd6f295bc6b74703ad051431d7fc2d3a3b12d548a1c31912a912",
+      "assets/apparato/power-down.png": "ad1bee6066d17bc40e9d0611fbc94751e8f4142692fa1c2bc3a271b63340f90f",
+      "assets/apparato/power-down-mini.webp": "9fc8626245066ad7d851d73b20f8ece4c775cab197c8f9e781b73d4873f0c348",
+      "assets/apparato/sere-personnel-recovery.png": "16f8d4204e9fcab13ac788a6e8a828a8568619c78698c6067119d1d3a0f58f9f",
+      "assets/apparato/sere-personnel-recovery-mini.webp": "b10b2637ac5e1a81687f8c72a6ec8fbfbfb9003c6687c59683b1d35589409bf9",
+      "assets/apparato/coscienza-sotto-pressione.png": "c00e9751eacd91c1cd0c47c50e2b3e6249188b683a7651dd4f2e2148855e4d2a",
+      "assets/apparato/coscienza-sotto-pressione-mini.webp": "b22d3ac230aec6723b9da22687b64eb273421057bddc77630c331bf5bc6f0729",
+      "assets/apparato/campo-di-coscienza.png": "d8ef1baeeec16839b8ad8af76ab4e631b8f0263829165f3aba9063e8176910df",
+      "assets/apparato/campo-di-coscienza-mini.webp": "08f67e7e15d5a7452f7898ad234b055e6054c2ba6f9a867a9673e5515ec2d442",
+      "assets/apparato/stato-di-coscienza.png": "9a3800214d213d3da27fa7fc5012ad192a1ccc4241053cee5b5dea432a59a2e4",
+      "assets/apparato/stato-di-coscienza-mini.webp": "e0da0e2c3cbf7cc006a755067fdd09939ee5f416f5e60ada5f77cd33a9038ded",
+      "assets/apparato/memoria-emotivamente-congruente.png": "adc2f749562e0eaae3599c9bb8125a65429265049e14d5698dc6543c7e7b615c",
+      "assets/apparato/memoria-emotivamente-congruente-mini.webp": "6dd8b3850005bd882c579dd2c8f190ae9f02ed7f98987f532f0e309fb36a00e3",
+      "assets/apparato/circuito-difensivo.png": "fc5339bb46ff35ba05826b6180f748d228f30f10525abb34634d7a483980a58a",
+      "assets/apparato/circuito-difensivo-mini.webp": "9a4ffa22a2c50b90f235ab4f86efa9961c3af4e8df07f01d23ce184adc274a11",
+      "assets/apparato/limit-architettura.png": "505ddb1a27da0088cc6fc558c96e260c144780f1e4d8785c59a4ea0421302c81",
+      "assets/apparato/limit-architettura-mini.webp": "37e659d80f18a9cf3dab80749cc6169785db4ae13c487a06de2c298f50be4f68",
+      "assets/apparato/psicologia-sere.png": "b2c4a0267233cb186bbb8afeeca2594265d49508b2542777ce51489aa5e969cf",
+      "assets/apparato/psicologia-sere-mini.webp": "d7f66894335f1a9a5fcc4a1cbbc61b882dc0b1597511029af0546e1e28ee3170",
+      "apparato-iconografico/index.html": "e58518a4955beed3810f7b90a36c11bded41a7de092ac79c8c48dc01c82da44a",
+      "apparato-iconografico/parte-4.html": "b35b424bf4f8c58f9af797f20b9abffcf18560d33101ab165531e9bf9d2e46e0"
+    }
   }
 }

@@ -14,7 +14,29 @@ output=(ROOT/args.output).resolve()
 assert output!=source and ROOT in output.parents, 'Output must be a project subfolder.'
 if output.exists():
     shutil.rmtree(output)
-shutil.copytree(source,output)
+# Keep the print originals in Git. Exclude only the PNGs whose lossless
+# replacements have been verified against the source pixels.
+from PIL import Image
+updates = json.loads((ROOT/'docs/content-updates.json').read_text())
+plates = updates['2026-12-24-apparato-webp-lossless']['files']
+plate_dir = source/'assets/apparato'
+archived = set()
+for name in plates:
+    webp = source/name
+    if webp.parent != plate_dir or webp.suffix != '.webp':
+        continue
+    png = webp.with_suffix('.png')
+    with Image.open(png) as original, Image.open(webp) as optimized:
+        assert original.size == optimized.size, f'Dimensions changed: {name}'
+        assert original.convert('RGBA').tobytes() == optimized.convert('RGBA').tobytes(), f'Pixel mismatch: {name}'
+    archived.add(png.name)
+assert len(archived) == 28, 'Expected 28 verified replacements'
+print(f'Lossless plates verified: {len(archived)}')
+shutil.copytree(source, output, ignore=lambda folder, names: archived if Path(folder) == plate_dir else set())
+for page in output.rglob('*.html'):
+    content = page.read_text()
+    for filename in archived:
+        assert 'assets/apparato/' + filename not in content, f'Archived PNG still linked in {page}: {filename}'
 # Temporary withdrawal from the published site; original files stay in the repository.
 withheld_files = [
     "assets/autore/articoli/cultural-awareness-comunicazione-psyops-2012.pdf",

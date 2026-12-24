@@ -412,5 +412,43 @@
       "apparato-iconografico/index.html": "e58518a4955beed3810f7b90a36c11bded41a7de092ac79c8c48dc01c82da44a",
       "apparato-iconografico/parte-4.html": "b35b424bf4f8c58f9af797f20b9abffcf18560d33101ab165531e9bf9d2e46e0"
     }
+  },
+  "2026-12-24-apparato-webp-lossless": {
+    "section": "Apparato iconografico · Parti I–IV",
+    "reason": "Le 28 tavole a colori sono pubblicate in WebP senza perdita. I PNG restano nel repository.",
+    "files": {
+      "apparato-iconografico/parte-1.html": "bd7e7aa089e335e5d13d360a356c74a79ac63ac6df58db841e0bc8d4ab32d6a1",
+      "apparato-iconografico/parte-2.html": "1277162d133a46b40474ab02919c4f564cd5544ea85c4e3fc7774b6e96e0eac0",
+      "apparato-iconografico/parte-3.html": "9f374d0496177997f37b475ead6f2ed4652fba620ecb58406f0b3bbdeced1b0a",
+      "apparato-iconografico/parte-4.html": "8b5b4d24d412f18d64fb2e98806f6181ec1d15b6544f49175eaa364de44cc6a8",
+      "assets/apparato/memoria.webp": "5b4a7129b20a229cc09efbd0f33a2b850ad64fb23a6d8e70b429ee344516f5bd",
+      "assets/apparato/yerkes-dodson.webp": "3f21551537b41661edcdad0e7bdac98453535804bc6feac4ad8a0d02c339e5ce",
+      "assets/apparato/limit-model.webp": "4e791ef558ec961954cdfee476a216ab68364b2da1c029879e64025632235593",
+      "assets/apparato/mentalizzazione-1a.webp": "f939a61b0cf1e818e5645043b6c38668faf60f7c7e23cb914b8123e4442377b1",
+      "assets/apparato/mentalizzazione-1b.webp": "bb0cd6ed1d56bf49402e2bf833a4eed9901577cd6a824839bb06068ea6ae1aea",
+      "assets/apparato/mentalizzazione-2a.webp": "13a44796a29a2331f5c1e0ca0c53ff680ead83d0d0f783cc9a9ec6dad1abe5a9",
+      "assets/apparato/mentalizzazione-2b.webp": "f96aade63318a1d46981bb79accb59af7f7c3cf62a560a45b9eced62a2079ed6",
+      "assets/apparato/euristiche.webp": "8c0a6d19ee7e363b6c1c86da6a239c664083f949faf990c798224a5551ce8bb0",
+      "assets/apparato/bias-1.webp": "4437c86be190db24a06b6c59ad118f47d2da0e02b9d5607bd8592515348da0e5",
+      "assets/apparato/bias-2.webp": "bb64af2f1ef90d585cdb51c20cd780565d0a5eb2aa0735d9023bf7da53f104ad",
+      "assets/apparato/bias-3.webp": "a2806e1f706c8c39b48e22d77b984248252ac5ddb8c4c0376ba117dc48a86afb",
+      "assets/apparato/ulteriori-bias-1.webp": "04cd52f104fdd5a8f506b7c2a770a82de65558bffb59b5ccad970a3dbc450e55",
+      "assets/apparato/ulteriori-bias-2.webp": "fca323bfaf1ee99ee83f40c20be6f994d2f65a38a3665a91bb8a349928a58279",
+      "assets/apparato/ulteriori-bias-3.webp": "b491b5c03f09f2f82afb1f997f0640e37a29bb7865b12f99847cb19b9b5b0d2d",
+      "assets/apparato/ulteriori-bias-4.webp": "58b2fb950d660b19fe05696ecf86a4b486afd8d7feafe5e6a8dbb7114d6ba9f5",
+      "assets/apparato/salute-limite-relazione.webp": "d7c3860259b782fb465db2276c22853118d13d173939e1501e7095bdccacc154",
+      "assets/apparato/stressor-fisici.webp": "0609b704394bcfbb294b21f395ab379dd7456fd7b7a5d7c905a32c7b2f1818df",
+      "assets/apparato/stressor-mentali.webp": "9d0c909beacc6fb802dbb6bf265fb782140a12862851a0dc3ea72666bda9566c",
+      "assets/apparato/power-up.webp": "f6a3518faab6a4a8ae56eccfe7f9d936534d592ab1ca1c8ba47b5195b68af9b4",
+      "assets/apparato/power-down.webp": "9a15dc26c5c4932e623d7010b8cf6ca258b7982aed5d6330389ca9bdb2116fcb",
+      "assets/apparato/sere-personnel-recovery.webp": "eb1493610cf4d6f14a0f2735af6d10ee60dc156411b332fef793f881eeb427d1",
+      "assets/apparato/coscienza-sotto-pressione.webp": "8f3575347538108fb75d8469d120e318f5ec4acce49a1317bfa5589ed5920099",
+      "assets/apparato/campo-di-coscienza.webp": "2dd98dc6af3b8f48c4c00e30ea1d7f2512b057235024d665db8e89e7c475488b",
+      "assets/apparato/stato-di-coscienza.webp": "1940646dc4b27302a72b9adabf2e557c0cc31a1f424f3fa85c1a90791dd64b4f",
+      "assets/apparato/memoria-emotivamente-congruente.webp": "3f4174356696d2299f810edeee771634cb9d98b12a5d7116c10ddf6a59965b84",
+      "assets/apparato/circuito-difensivo.webp": "059ec6d61ae26317b072d438797b25e0516e0991c002a0d304f580ce55f35269",
+      "assets/apparato/limit-architettura.webp": "3b1561fff17412f17951f4005909f2fdc7216b0aeaf12c8a342d589d56270768",
+      "assets/apparato/psicologia-sere.webp": "e7252ef919690c520bdafafd8c7c2e4cb24630231e665f9e3fffe34a891fa071"
+    }
   }
 }

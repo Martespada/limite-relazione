@@ -38,3 +38,10 @@
 .ic-pairs .ic-plate h3{margin-bottom:10px}
 .ic-polarities{font:italic 17px/1.5 Georgia,serif;color:var(--muted);margin:0 0 18px}
 @media(min-width:801px){.ic-pairs{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1020px;margin:26px auto}.ic-pairs .ic-plate img{margin:auto 0 0}}
+
+.ic-supplement{grid-column:1/-1}
+.ic-samples{display:flex;align-items:center;justify-content:center;gap:6%}
+.ic-samples img{width:44%;max-width:145px}
+.ic-contents{display:flex;gap:6px 24px;flex-wrap:wrap}
+.ic-sere .ic-plate img{aspect-ratio:auto}
+@media(max-width:620px){.ic-samples{flex-direction:column;gap:8px}.ic-samples img{width:66%}.ic-contents .ic-jump{padding-block:10px}}

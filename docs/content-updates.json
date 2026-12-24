@@ -450,5 +450,80 @@
       "assets/apparato/limit-architettura.webp": "3b1561fff17412f17951f4005909f2fdc7216b0aeaf12c8a342d589d56270768",
       "assets/apparato/psicologia-sere.webp": "e7252ef919690c520bdafafd8c7c2e4cb24630231e665f9e3fffe34a891fa071"
     }
+  },
+  "2026-12-24-appendici-glossario": {
+    "section": "Appendici e glossario",
+    "reason": "Tre tavole SERE e quattro schede del glossario ragionato.",
+    "pixels": {
+      "assets/apparato/survival-evasion.webp": {
+        "size": [
+          1386,
+          2080
+        ],
+        "rgba": "8f32a03e5285c569f75fff65029b482b3174ae5754344daa91476dd3bd92f1aa"
+      },
+      "assets/apparato/sopravvivenza-statica.webp": {
+        "size": [
+          1675,
+          2976
+        ],
+        "rgba": "349c0f52f93c9ee5250864e6a2da38b2332972880fd36eeda9354e1d2441bfa1"
+      },
+      "assets/apparato/resistance-extraction.webp": {
+        "size": [
+          2898,
+          4096
+        ],
+        "rgba": "e966b5b85b24f204bcf2e2f098127584fc37c38bea7d979544a268a7f00a859c"
+      },
+      "assets/apparato/concetti-fondamentali.webp": {
+        "size": [
+          1426,
+          2535
+        ],
+        "rgba": "22abcb1680b46847ff98dd67e43728165f2c071d8ddf42fe2ceadbf265a84069"
+      },
+      "assets/apparato/cognizione-sotto-pressione.webp": {
+        "size": [
+          1426,
+          2535
+        ],
+        "rgba": "d934889bd08a593aa858e87338dc3e4f7e0d02185611dc636fb62d9513bdcbb4"
+      },
+      "assets/apparato/dinamiche-relazionali.webp": {
+        "size": [
+          1426,
+          2535
+        ],
+        "rgba": "79e77f66ff802478d2e7eabf97d9e33e4f0a357aa6160559c377fa3fc55b001f"
+      },
+      "assets/apparato/glossario-limit.webp": {
+        "size": [
+          1426,
+          2535
+        ],
+        "rgba": "249dce81e1cfe66fff03017500660c39ac54264f688e0434816862138a8b8c87"
+      }
+    },
+    "files": {
+      "assets/apparato/survival-evasion.webp": "d3b2b6283ec98d6d0df6d936f4264a5a7b13f788e4c8ec07c118092b215ffc5a",
+      "assets/apparato/survival-evasion-mini.webp": "2d909d12835cf8f73d5e8036e7e52ce44d16f60a137b8af0e42a2476c2078130",
+      "assets/apparato/sopravvivenza-statica.webp": "f8174f84cda216eeb2965dc86cd486b31d450f785ac3e2abe2a81e79bbe61cdb",
+      "assets/apparato/sopravvivenza-statica-mini.webp": "81c1156df3314e1e65de0d9a7c99aa3994e1e037abb9f488130348b380b8fc58",
+      "assets/apparato/resistance-extraction.webp": "d40d5dc4cc4155834cab170e1b57a9aaf9b8acdde98f8e871f9429fbb8161056",
+      "assets/apparato/resistance-extraction-mini.webp": "08a2069bf5476a8efee6dec6d7c876ca9c8262bef6a86cdf28d244f19ca36539",
+      "assets/apparato/concetti-fondamentali.webp": "e7931c8c3854f345b77bd7a9e6f129db89a68d5710a3983aac53e0adc62b9d55",
+      "assets/apparato/concetti-fondamentali-mini.webp": "d68b19c39b121e6636aefb3ecf67ee7921a2988042a36fd113d75f1547a833ed",
+      "assets/apparato/cognizione-sotto-pressione.webp": "fb6d0bd0effbc3d35604f71b49e28909866a98e8c8a759f21a5f154edea03b11",
+      "assets/apparato/cognizione-sotto-pressione-mini.webp": "3eb03630103c299e4606df8461bb9276b1ef73609d27692a019827d18677f01a",
+      "assets/apparato/dinamiche-relazionali.webp": "09c3d4c4f36e727f36d4df054e701bd9173af917fc3383226b01acdf1114fc91",
+      "assets/apparato/dinamiche-relazionali-mini.webp": "9eff2b6ab5d8f23dc4fba0cffef778758bf3e15f99889e07637188bd08eeec87",
+      "assets/apparato/glossario-limit.webp": "bf13547e787902165d86b0b876192818058658c2edc9c7a6266dfa5afdd0c8f9",
+      "assets/apparato/glossario-limit-mini.webp": "984c53f21cdba1e30c42133f1866826ff67654e5b94c267567facc32b6398bfb",
+      "apparato-iconografico/index.html": "c68709e9a76bd45437d008f8e9c5db207cc00920ae2f1fdd508578a113436404",
+      "apparato-iconografico/parte-4.html": "4842100b3c9986f896beea03325f5d68dae127ac2d0d8e34b22a1a851ee04553",
+      "apparato-iconografico/apparato.css": "cc634b94a66178acfe2fae4eb3e79405eab55cdb27cd3da888ea62985752ce2f",
+      "apparato-iconografico/appendici.html": "045e4bb8c7b7563f2585717f3a10c6b9c4f4a76b83ec2ea016d79b34dfbaec36"
+    }
   }
 }

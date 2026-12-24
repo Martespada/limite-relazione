@@ -32,6 +32,14 @@ for name in plates:
     archived.add(png.name)
 assert len(archived) == 28, 'Expected 28 verified replacements'
 print(f'Lossless plates verified: {len(archived)}')
+# Check decoded pixels against the original illustrations embedded in Word.
+supplement = updates['2026-12-24-appendici-glossario']['pixels']
+assert len(supplement) == 7
+for name, record in supplement.items():
+    with Image.open(source/name) as image:
+        assert image.format == 'WEBP' and list(image.size) == record['size'], name
+        assert hashlib.sha256(image.convert('RGBA').tobytes()).hexdigest() == record['rgba'], name
+print(f'Lossless supplementary plates verified: {len(supplement)}')
 shutil.copytree(source, output, ignore=lambda folder, names: archived if Path(folder) == plate_dir else set())
 for page in output.rglob('*.html'):
     content = page.read_text()

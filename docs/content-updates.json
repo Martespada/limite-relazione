@@ -322,5 +322,20 @@
       "saggi.html": "6fb6f32887bab4a2afa86d64f57fcdc02cbbc01b647c21e25b11203389ee63f9",
       "site.css": "c397e705597e67e589ee941f0ddf3d2ad242df89512e924711c5f339cea11af9"
     }
+  },
+  "2026-12-24-infografiche-parte-i": {
+    "section": "Apparato iconografico · Parte I",
+    "reason": "Tre infografiche a colori, alle pagine 37, 55 e 61 del volume.",
+    "files": {
+      "assets/apparato/memoria.png": "d38321081a837d4001ea2309806505d7c08e933c1f109c782e9c5f42706e3cd7",
+      "assets/apparato/memoria-mini.webp": "2f8d8bda4cb9c16155ed99c429774b714cd4be8064b921a3abce58dc9e0c897b",
+      "assets/apparato/yerkes-dodson.png": "052952e755d7254ebfd3b96013558597af3d98da7d754083d0efbec677f4026b",
+      "assets/apparato/yerkes-dodson-mini.webp": "7d70f8ff860d5b35f5bc7306ab459808beb08b212a8861ae21ad8c91f5647f79",
+      "assets/apparato/limit-model.png": "3bf3adbb1adc81b0bd26583b38617b73178ac3443685ee4f214989696f3711aa",
+      "assets/apparato/limit-model-mini.webp": "abf89d2ee570d880ed0b86f263f1256a3712955ceddf514bacb0284b52242ad2",
+      "apparato-iconografico/index.html": "9c6e3fdf3937d1b34a0de5ce761367e0475ba48f4aa5aa17ea7c1d67fa617d87",
+      "apparato-iconografico/parte-1.html": "20ced742c185e0a66b9b8ff3dd468234a2e1d7a384b46af568f19699b8486a6d",
+      "apparato-iconografico/apparato.css": "be88e7849155cfde3c57b76000e63638219936f11237d573ac023ffdd59428ee"
+    }
   }
 }

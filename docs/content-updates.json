@@ -354,5 +354,29 @@
       "apparato-iconografico/parte-2.html": "d53c4e598a905f658877ae76746f08d150062393529720d5970fe218d5b508c5",
       "apparato-iconografico/apparato.css": "2e3c9ac96ef99ab6898054ebe804cee603f6b9c0e64a46706cecad115b439cac"
     }
+  },
+  "2026-12-24-infografiche-parte-iii": {
+    "section": "Apparato iconografico · Parte III",
+    "reason": "Otto tavole sulle euristiche e sui bias cognitivi alle pagine 130–133 e 139–142.",
+    "files": {
+      "assets/apparato/euristiche.png": "f2b15a348396f00d0248d95370e57a2ea85c0cda2aa489a077f919753d913422",
+      "assets/apparato/euristiche-mini.webp": "687178e00c7ea1149fc84003ef6364c2814b520f8bbc37cec54e007b3cc44ba4",
+      "assets/apparato/bias-1.png": "c5f6201c33443cea09fd8e1f4c077510f7e5036d15d6628dd971d939ae0f03ef",
+      "assets/apparato/bias-1-mini.webp": "16a4c75645844fe288a72bcff8604cfb0239ebc0368d9d354c98b660d3169d96",
+      "assets/apparato/bias-2.png": "e41fe9d7e5200a7e93c6dff4e331455f331de58f40b3bcfd81c24d654f3eabd6",
+      "assets/apparato/bias-2-mini.webp": "6720c9b2077d5153543505602499506ad1335d2511d482d723db1ea95e721b84",
+      "assets/apparato/bias-3.png": "d877e5107b9f0e96cecae677df0c1b884a017cba673636876f92fbe0358d06ed",
+      "assets/apparato/bias-3-mini.webp": "e84eb9ded7adda87d2609f7f870ade34ac2027fa1b65597ac558f5cdd4ef36fc",
+      "assets/apparato/ulteriori-bias-1.png": "8a83123d894ec842da3d01c9ba3dfad6b1f1e96f4c3d3f78707f8b837b0bd7b6",
+      "assets/apparato/ulteriori-bias-1-mini.webp": "b56a1f5688be7d8886f75dfaa12990366a2eb6051f1addf0cc0916ad5da4745c",
+      "assets/apparato/ulteriori-bias-2.png": "52bfdf64960ae9a83c04604e6d53b5a9e789838ab0bb4580e2d3b77f71c47fa2",
+      "assets/apparato/ulteriori-bias-2-mini.webp": "0f8d9cd4e590a71ccfd5cfadb7baae80456e9a1cbf0c2c77324d9c2b0c8c5149",
+      "assets/apparato/ulteriori-bias-3.png": "af8a031d37c34a1f73001ca2915e22db9f25d2ffafb37417c7f67a467416187e",
+      "assets/apparato/ulteriori-bias-3-mini.webp": "c9fdebb52507285dbbbcb45b5226e35789403774974ee6b3fbdd674ab3195f0e",
+      "assets/apparato/ulteriori-bias-4.png": "0f17625af64b722d24b8e15181459d1e05b8a80e8302866587ebd755020baa64",
+      "assets/apparato/ulteriori-bias-4-mini.webp": "935dc8b407a05f514076201856bbdcb7e01d9c695b39bd71221b7e36f48332ec",
+      "apparato-iconografico/index.html": "2db73c1ccae5c1952cb83e8ce2f92d3fe290d39c60c7d17281c7e1d01e72487c",
+      "apparato-iconografico/parte-3.html": "3f74afa8ff0bc78dad4d84c586d3640debc9934b1f4c9ccfd9e7ad20fdd7238e"
+    }
   }
 }

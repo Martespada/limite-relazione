@@ -296,5 +296,31 @@
       "articoli/teoria-dei-giochi.html": "e83f0fdbf749793215b471cb18211f9f52de2d139d5013eced24a3a4219914ab",
       "articoli/teoria-dei-giochi.pdf": "043c374726fbcfe7551c182229c6992be3e26116e0fe2747fb7ca2e31acde686"
     }
+  },
+  "2026-12-24-apparato-iconografico": {
+    "section": "Apparato iconografico",
+    "reason": "Le quattro copertine a colori del volume, con ingrandimento e navigazione per Parte.",
+    "files": {
+      "apparato-iconografico/apparato.css": "990dc332b76d94cb8c00a505cad35594990ae1ebb9c295cdb455e3644e7b406e",
+      "apparato-iconografico/index.html": "67f8ec451b766171f42d2334649fce1d0f710d1fd66a7178cca8155c03b502b2",
+      "apparato-iconografico/parte-1.html": "cc7cdbaf6cc0f92195eb3ff333f53b0959480f66e5e785f9ea63dddfeb8ac7e1",
+      "apparato-iconografico/parte-2.html": "212b0081e50048ed2ab5cef9ad7b11edc8f938b3cd3f0121497e3539f6afb843",
+      "apparato-iconografico/parte-3.html": "2b734e5a3bc40236c65f6f86c50c6e2b1e386a8b3105d3b563ac4879eb250437",
+      "apparato-iconografico/parte-4.html": "2dd43c4b0b9269e45bfd370e058b6f69cc8ec2cd5c2a8676ce220f1bde2979ae",
+      "articoli.html": "240807f744256b1a6cb1fde6fed9ec61293644a74aab5bb425bd059d6fa8d1c3",
+      "assets/apparato/parte-1-mini.webp": "944446e6d2cd4b55f76b33c6e051e1ed48a77001b874b2a717ccf418c17c8e6d",
+      "assets/apparato/parte-1.webp": "9415b45deb278fa8d0d6cd989bd789dc83534d69c04e1ab8e0f09a953c1bd95c",
+      "assets/apparato/parte-2-mini.webp": "b56bbcff60e2af23b35efbe1761ab25d2a5c5994726a8f5b98653e4682a05da6",
+      "assets/apparato/parte-2.webp": "701d4655e17a4aac0b837339831fe921e5fd00503d1b3aa0b2bccad3f99a8d38",
+      "assets/apparato/parte-3-mini.webp": "a27525fd7189fb8f695ccb9333800b972c15ada66cff25fcb974585d19bd2021",
+      "assets/apparato/parte-3.webp": "3818efffc8d9f70bcc88ebd321e29dc6fb5bf9158a2417528272645b295157a7",
+      "assets/apparato/parte-4-mini.webp": "9c113bb35c1c4fe14d410d3abd8c10fe2de84070f147defbd7705de5d2429c65",
+      "assets/apparato/parte-4.webp": "b3adc11d41b55461fd3117a4a2c05f4a54b98eca4efb3e10af72cddae6016a47",
+      "atlante.html": "d705e7fc6f6c4d5103b7fdf1a101815a47ef8ba10dd680a34f8a701f6697ddca",
+      "autore.html": "7a8c97581229076fa96930757da3e1e5525bd9fbb7fe50093a185d1c8ad1d2fc",
+      "index.html": "78c64bf877047e97f0adf4835f3d3b36d3c0fd8696db3ac7a0ba02834d27d679",
+      "saggi.html": "6fb6f32887bab4a2afa86d64f57fcdc02cbbc01b647c21e25b11203389ee63f9",
+      "site.css": "c397e705597e67e589ee941f0ddf3d2ad242df89512e924711c5f339cea11af9"
+    }
   }
 }

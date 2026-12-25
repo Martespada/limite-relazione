@@ -111,7 +111,7 @@
     const attribution=p.modelAttribution?`<div class="v2-detail-ref"><strong>${escape(p.authors.join(', '))}</strong><p>${escape(p.modelAttribution)}</p></div>`:'';
     const pending=!entries&&!attribution?`<p>${escape(p.authors.join(', '))}${p.authors.length?'. ':''}Riferimento specifico da completare.</p>`:'';
     const others=related(posters,p);
-    $('poster-detail-body').innerHTML=`<div class="v2-detail-layout"><div class="v2-detail-visual"><img src="${p.thumb}" width="420" height="747" alt="${p.altText?escape(p.altText):`${escape(p.name)} · ${escape(p.animal)}`}"><div class="v2-detail-actions"><a href="${p.original}" data-media="${escape(p.name)}">Ingrandisci ${ICON}</a><a href="${p.original}" download="${p.id}.png">Scarica PNG ↓</a><button type="button" id="copy-poster-link">Copia link</button></div>${p.variants.map(v=>`<a class="v2-inline" href="${v.image}" data-media="${escape(v.name)}">${escape(v.name)} ${ICON}</a>`).join('')}</div><div class="v2-detail-copy"><span class="status ${p.status}">${labels[p.status]}</span><p class="v2-kicker" style="margin-top:17px">${escape(p.section)}</p><h2 id="detail-heading">${escape(p.name)}</h2><div class="v2-detail-english">${escape(p.english)} · ${escape(p.animal)}</div>${p.bookTitle?`<p class="v2-detail-book">Approfondito in ${p.bookUrl?`<a href="${escape(p.bookUrl)}" target="_blank" rel="noopener noreferrer"><strong>${escape(p.bookTitle)}</strong> ${ICON}</a>`:`<strong>${escape(p.bookTitle)}</strong>`}.</p>`:''}${p.slogan?`<blockquote>${escape(p.slogan)}${p.closing?`<small>${escape(p.closing)}</small>`:''}</blockquote>`:''}<h3>${escape(heading(p))}</h3><p>${escape(p.description)}</p><div class="v2-detail-example"><h3>UN ESEMPIO CONCRETO</h3><p>${escape(p.example)}</p><p>${escape(p.question)}</p></div><h3>${escape(p.referenceHeading||(p.modelAttribution?'AUTORE E PROVENIENZA':'AUTORI E RIFERIMENTI'))}</h3>${attribution}${entries}${pending}<p class="v2-detail-origin">${escape(p.referenceOrigin)}</p>${readings.length?`<h3>LETTURE COLLEGATE</h3><div class="v2-related-list">${readings.map(a=>`<a href="${a.url}">${escape(a.title)} ${ICON}</a>`).join('')}</div>`:''}${others.length?`<h3>ESPLORA ANCHE</h3><div class="v2-related-list">${others.map(x=>`<a href="#bias=${x.id}" data-related="${x.id}">${escape(x.name)} ${ICON}</a>`).join('')}</div>`:''}<details class="v2-detail-note"><summary>Note sulla scheda</summary><p>${escape(p.note)}</p></details></div></div>`;
+    $('poster-detail-body').innerHTML=`<div class="v2-detail-layout"><div class="v2-detail-visual"><img src="${p.thumb}" width="420" height="747" alt="${p.altText?escape(p.altText):`${escape(p.name)} · ${escape(p.animal)}`}"><div class="v2-detail-actions"><a href="${p.original}" data-media="${escape(p.name)}">Ingrandisci ${ICON}</a><a href="${p.pngSource || p.original}" ${p.pngSource ? `data-poster-webp="${escape(p.original)}"` : ''} download="${p.id}.png">Scarica PNG ↓</a><button type="button" id="copy-poster-link">Copia link</button></div>${p.variants.map(v=>`<a class="v2-inline" href="${v.image}" data-media="${escape(v.name)}">${escape(v.name)} ${ICON}</a>`).join('')}</div><div class="v2-detail-copy"><span class="status ${p.status}">${labels[p.status]}</span><p class="v2-kicker" style="margin-top:17px">${escape(p.section)}</p><h2 id="detail-heading">${escape(p.name)}</h2><div class="v2-detail-english">${escape(p.english)} · ${escape(p.animal)}</div>${p.bookTitle?`<p class="v2-detail-book">Approfondito in ${p.bookUrl?`<a href="${escape(p.bookUrl)}" target="_blank" rel="noopener noreferrer"><strong>${escape(p.bookTitle)}</strong> ${ICON}</a>`:`<strong>${escape(p.bookTitle)}</strong>`}.</p>`:''}${p.slogan?`<blockquote>${escape(p.slogan)}${p.closing?`<small>${escape(p.closing)}</small>`:''}</blockquote>`:''}<h3>${escape(heading(p))}</h3><p>${escape(p.description)}</p><div class="v2-detail-example"><h3>UN ESEMPIO CONCRETO</h3><p>${escape(p.example)}</p><p>${escape(p.question)}</p></div><h3>${escape(p.referenceHeading||(p.modelAttribution?'AUTORE E PROVENIENZA':'AUTORI E RIFERIMENTI'))}</h3>${attribution}${entries}${pending}<p class="v2-detail-origin">${escape(p.referenceOrigin)}</p>${readings.length?`<h3>LETTURE COLLEGATE</h3><div class="v2-related-list">${readings.map(a=>`<a href="${a.url}">${escape(a.title)} ${ICON}</a>`).join('')}</div>`:''}${others.length?`<h3>ESPLORA ANCHE</h3><div class="v2-related-list">${others.map(x=>`<a href="#bias=${x.id}" data-related="${x.id}">${escape(x.name)} ${ICON}</a>`).join('')}</div>`:''}<details class="v2-detail-note"><summary>Note sulla scheda</summary><p>${escape(p.note)}</p></details></div></div>`;
     if(!$('poster-detail').open)$('poster-detail').showModal();
     document.body.style.overflow='hidden';$('poster-detail').scrollTop=0;
     if(push)setURL(true,'#bias='+p.id); else setURL(false,'#bias='+p.id);
@@ -129,6 +129,43 @@
     const id=location.hash.match(/^#bias=([a-z0-9-]+)$/)?.[1];
     if(id&&byId.has(id))open(id,false);else if($('poster-detail').open)close(false);
   }
+  // The static build keeps the original PNGs in Git, outside the Pages quota.
+  async function downloadPNG(link) {
+    if (link.dataset.busy) return;
+    link.dataset.busy = '1';
+    try {
+      let blob;
+      try {
+        const response = await fetch(link.href, {credentials: 'omit'});
+        if (!response.ok) throw new Error('PNG unavailable');
+        blob = await response.blob();
+        if (blob.type !== 'image/png') throw new Error('Unexpected image type');
+      } catch {
+        // Keep downloads working if access to raw.githubusercontent.com is blocked.
+        const image = new Image();
+        image.src = link.dataset.posterWebp;
+        await image.decode();
+        const canvas = document.createElement('canvas');
+        canvas.width = image.naturalWidth;
+        canvas.height = image.naturalHeight;
+        canvas.getContext('2d').drawImage(image, 0, 0);
+        blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+        canvas.width = canvas.height = 0;
+      }
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = link.download;
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    } catch {
+      location.assign(link.href);
+    } finally {
+      delete link.dataset.busy;
+    }
+  }
+
   function toast(text) { clearTimeout(toastTimer);$('atlas-toast').textContent=text;$('atlas-toast').hidden=false;toastTimer=setTimeout(()=>$('atlas-toast').hidden=true,3000); }
   async function copy() {
     try { await navigator.clipboard.writeText(location.href);toast('Link della scheda copiato.'); }
@@ -145,6 +182,8 @@
   $('load-more').addEventListener('click',()=>{const firstNew=limit;limit+=24;renderGrid();remember();document.querySelectorAll('.v2-poster-card')[firstNew]?.focus({preventScroll:true});});
   $('atlas-grid').addEventListener('click',e=>{const button=e.target.closest('[data-poster]');if(button)open(button.dataset.poster);});
   $('poster-detail').addEventListener('click',e=>{
+    const png=e.target.closest('[data-poster-webp]');
+    if(png){e.preventDefault();downloadPNG(png);return;}
     const link=e.target.closest('[data-related]');if(link){e.preventDefault();open(link.dataset.related);}
     if(e.target.closest('#copy-poster-link'))copy();
     if(e.target!==$('poster-detail'))return;const r=$('poster-detail').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close();

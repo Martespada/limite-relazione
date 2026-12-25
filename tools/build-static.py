@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import shutil
+from poster_webp import optimize_posters
 
 ROOT=Path(__file__).resolve().parent.parent
 parser=argparse.ArgumentParser()
@@ -41,6 +42,7 @@ for name, record in supplement.items():
         assert hashlib.sha256(image.convert('RGBA').tobytes()).hexdigest() == record['rgba'], name
 print(f'Lossless supplementary plates verified: {len(supplement)}')
 shutil.copytree(source, output, ignore=lambda folder, names: archived if Path(folder) == plate_dir else set())
+optimize_posters(output)
 for page in output.rglob('*.html'):
     content = page.read_text()
     for filename in archived:

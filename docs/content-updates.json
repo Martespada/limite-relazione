@@ -525,5 +525,10 @@
       "apparato-iconografico/apparato.css": "cc634b94a66178acfe2fae4eb3e79405eab55cdb27cd3da888ea62985752ce2f",
       "apparato-iconografico/appendici.html": "045e4bb8c7b7563f2585717f3a10c6b9c4f4a76b83ec2ea016d79b34dfbaec36"
     }
+  },
+  "2026-12-25-poster-webp-lossless": {
+    "files": {
+      "atlas.js": "2ea7d27831052b2c3429820cd187edc0d6e420fb9c91da02d5107c9493e0090c"
+    }
   }
 }

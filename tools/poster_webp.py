@@ -19,7 +19,7 @@ def optimize_posters(output):
 
     def encode(name):
         png = output / name
-        webp = png.with_suffix('.webp')
+        webp = png.with_suffix('.lossless.webp')
         if (png.parent != output / 'assets/definitivi' or png.suffix != '.png'
                 or name not in catalogue or webp.exists()):
             raise ValueError(f'Unexpected poster path or collision: {name}')
@@ -43,7 +43,7 @@ def optimize_posters(output):
     after = sum(y for _, y in sizes)
     for name in paths:
         png = output / name
-        webp = png.with_suffix('.webp')
+        webp = png.with_suffix('.lossless.webp')
         target = webp.relative_to(output).as_posix()
         for old, new in [(name, target), (quote(name), quote(target))]:
             mapping[old] = new

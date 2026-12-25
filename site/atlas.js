@@ -134,24 +134,18 @@
     if (link.dataset.busy) return;
     link.dataset.busy = '1';
     try {
-      let blob;
-      try {
-        const response = await fetch(link.href, {credentials: 'omit'});
-        if (!response.ok) throw new Error('PNG unavailable');
-        blob = await response.blob();
-        if (blob.type !== 'image/png') throw new Error('Unexpected image type');
-      } catch {
-        // Keep downloads working if access to raw.githubusercontent.com is blocked.
-        const image = new Image();
-        image.src = link.dataset.posterWebp;
-        await image.decode();
-        const canvas = document.createElement('canvas');
-        canvas.width = image.naturalWidth;
-        canvas.height = image.naturalHeight;
-        canvas.getContext('2d').drawImage(image, 0, 0);
-        blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
-        canvas.width = canvas.height = 0;
-      }
+      // Re-encode locally at full pixel dimensions. The link still points to
+      // the archived PNG if the browser cannot allocate a full-size canvas.
+      const image = new Image();
+      image.src = link.dataset.posterWebp;
+      await image.decode();
+      const canvas = document.createElement('canvas');
+      canvas.width = image.naturalWidth;
+      canvas.height = image.naturalHeight;
+      canvas.getContext('2d').drawImage(image, 0, 0);
+      const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+      canvas.width = canvas.height = 0;
+      if (!blob) throw new Error('PNG export unavailable');
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = link.download;

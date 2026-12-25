@@ -530,5 +530,11 @@
     "files": {
       "atlas.js": "f6d60a329997622c9e4b84295e670bcac61794de7a2cd57c115445cbc987fbc2"
     }
+  },
+  "2026-12-25-copertina-parte-iii": {
+    "files": {
+      "assets/apparato/parte-3-mini.webp": "cdd73c764f34e3e8aff9150a5115d0374b5c510bf9db4599ecd97983ac397d58",
+      "assets/apparato/parte-3.webp": "2aea234445e045b596bfc6ebc3f9fbcdfaded406820704af07823ddc90d99726"
+    }
   }
 }

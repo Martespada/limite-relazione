@@ -536,5 +536,12 @@
       "assets/apparato/parte-3-mini.webp": "cdd73c764f34e3e8aff9150a5115d0374b5c510bf9db4599ecd97983ac397d58",
       "assets/apparato/parte-3.webp": "2aea234445e045b596bfc6ebc3f9fbcdfaded406820704af07823ddc90d99726"
     }
+  },
+  "2027-01-01-anteprima-limite-relazione": {
+    "files": {
+      "saggi.html": "9880bcf6a1b947a78e01fbe687a098ad96bf59374df3b91617a4f547406613d6",
+      "assets/saggi/limite-e-relazione-anteprima.pdf": "f048d652d9127905c90fa05bd5b944efa0b4fa7ff47c9246cafd3cfa44ff07c4",
+      "assets/saggi/limite-e-relazione-copertina.webp": "0eda7f8195ba1e2c5884952431c30856929aa752aaf686a003dd4bc5a102ca06"
+    }
   }
 }

@@ -543,5 +543,10 @@
       "assets/saggi/limite-e-relazione-anteprima.pdf": "f048d652d9127905c90fa05bd5b944efa0b4fa7ff47c9246cafd3cfa44ff07c4",
       "assets/saggi/limite-e-relazione-copertina.webp": "0eda7f8195ba1e2c5884952431c30856929aa752aaf686a003dd4bc5a102ca06"
     }
+  },
+  "2027-01-01-amazon-limite-relazione": {
+    "files": {
+      "saggi.html": "33f44feaf1e6a1f3770fac30a27b2817f90e704e693e834e3902845fba87d53c"
+    }
   }
 }

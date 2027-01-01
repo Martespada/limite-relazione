@@ -583,5 +583,12 @@
     "files": {
       "saggi.html": "aa74a43602b5959363396bf54edd4f691fc8138eb0c2402e697a5a50bedf131a"
     }
+  },
+  "2027-01-01-atlante-124-riflessioni": {
+    "files": {
+      "atlas-data.js": "288b4b8aafd911b54f08b0b4f261db59670a9b5755b2f5d99f9a52d729c54ca4",
+      "atlas.js": "5b90e08d384f18fce81b29d2b82f44833bb2627a5b81b2a9a858b1b12b465296",
+      "atlante.html": "15fea6a741fe000b46e409a88caf6de9adef02652637ab8bd814b01472a56f88"
+    }
   }
 }

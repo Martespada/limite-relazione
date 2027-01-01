@@ -553,5 +553,18 @@
     "files": {
       "saggi.html": "585f3cc4575d03ce92939013bab9f582edad2a4b7cc80f36548f9b5259ac6e58"
     }
+  },
+  "2027-01-01-ripristino-articoli": {
+    "restored": [
+      "assets/autore/articoli/cultural-awareness-comunicazione-psyops-2012.pdf",
+      "assets/autore/articoli/aquila-omnia-diario-di-bordo-2021.pdf",
+      "assets/autore/articoli/cultural-awareness-cover.webp",
+      "assets/autore/articoli/aquila-omnia-cover.webp"
+    ],
+    "files": {
+      "articoli.html": "e9e33f7c51ecc42e1c620669232998a1bd9fe65be22fc8c8d2157a256adbf9c6",
+      "autore.html": "9c43a51d14c43435ebc62d7f232dd7bdf2626c8ce756bcf2c3cebb01b6708138",
+      "site.js": "651d69971025561e919c01a74132e91f1c67eba2414979bdec9a090085dabc66"
+    }
   }
 }

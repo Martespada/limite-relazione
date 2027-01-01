@@ -63,17 +63,17 @@
     type.value = [...type.options].some(option => option.value === query.get('formato')) ? query.get('formato') : 'all';
     function filter() {
       const words = normalize(input.value).trim().split(/\s+/).filter(Boolean);
-      let total = 0, pdf = 0, article = 0;
+      let total = 0;
       items.forEach(item => {
         item.hidden = !((type.value === 'all' || item.dataset.kind === type.value) && words.every(w => normalize(item.dataset.search).includes(w)));
-        if (!item.hidden) { total++; item.dataset.kind === 'pdf' ? pdf++ : article++; }
+        if (!item.hidden) total++;
       });
       document.getElementById('reading-count').textContent = `${total} ${total === 1 ? 'lettura' : 'letture'}`;
       document.getElementById('reading-empty').hidden = total !== 0;
       const grid = document.querySelector('.v2-archive-grid');
       grid.hidden = !items.some(item => !item.hidden && grid.contains(item));
       const pdfSection = document.querySelector('.v2-pdf-section');
-      if (pdfSection) pdfSection.hidden = pdf === 0;
+      if (pdfSection) pdfSection.hidden = !items.some(item => !item.hidden && pdfSection.contains(item));
       const url = new URL(location.href);
       input.value.trim() ? url.searchParams.set('q',input.value.trim()) : url.searchParams.delete('q');
       type.value !== 'all' ? url.searchParams.set('formato',type.value) : url.searchParams.delete('formato');

@@ -47,23 +47,9 @@ for page in output.rglob('*.html'):
     content = page.read_text()
     for filename in archived:
         assert 'assets/apparato/' + filename not in content, f'Archived PNG still linked in {page}: {filename}'
-# Temporary withdrawal from the published site; original files stay in the repository.
-withheld_files = [
-    "assets/autore/articoli/cultural-awareness-comunicazione-psyops-2012.pdf",
-    "assets/autore/articoli/aquila-omnia-diario-di-bordo-2021.pdf",
-    "assets/autore/articoli/cultural-awareness-cover.webp",
-    "assets/autore/articoli/aquila-omnia-cover.webp"
-]
-for relative in withheld_files:
-    path = output / relative
-    assert path.is_file(), f'Withheld source missing: {relative}'
-    path.unlink()
-for relative in withheld_files:
-    assert not (output / relative).exists(), f'Withheld file present in public output: {relative}'
-for page in output.rglob('*.html'):
-    content = page.read_text()
-    for relative in withheld_files:
-        assert Path(relative).name not in content, f'Withheld file still linked in {page}: {relative}'
+# Both original articles and their covers must be available in the published site.
+for relative in updates['2027-01-01-ripristino-articoli']['restored']:
+    assert (output / relative).is_file(), f'Missing article asset: {relative}'
 paths=list(output.rglob('*'))
 assert not any(p.is_symlink() for p in paths), 'Pages artifacts cannot contain symbolic links.'
 files=[p for p in paths if p.is_file()]

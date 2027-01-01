@@ -566,5 +566,10 @@
       "autore.html": "9c43a51d14c43435ebc62d7f232dd7bdf2626c8ce756bcf2c3cebb01b6708138",
       "site.js": "651d69971025561e919c01a74132e91f1c67eba2414979bdec9a090085dabc66"
     }
+  },
+  "2027-01-01-autore-limite-relazione": {
+    "files": {
+      "autore.html": "5d0220839bc238e7d9376cfa7ddf2a994af519fd536b7a789b11828838f885e3"
+    }
   }
 }

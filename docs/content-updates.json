@@ -571,5 +571,12 @@
     "files": {
       "autore.html": "5d0220839bc238e7d9376cfa7ddf2a994af519fd536b7a789b11828838f885e3"
     }
+  },
+  "2027-01-01-universo-cinque-saggi": {
+    "files": {
+      "saggi.html": "73867e4a5e390207fe4736dc625c01ec3b68769073b7f76e8d5932326d7f3319",
+      "assets/autore/universo-psiche-thanatos-5-saggi.png": "6dad925b1444bfb58dc4cdf43b4105a300812a30c0c8a3ebdfb2603b31bf1492",
+      "assets/autore/universo-psiche-thanatos-5-saggi.webp": "56e2a5d0ac6f49cd768669c1c4bea46a930a86503409a8060952035b9fc96aaa"
+    }
   }
 }
